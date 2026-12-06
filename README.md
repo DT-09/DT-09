@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/hero-observatory.svg" width="100%" alt="Dhairya T. — personal identity card" />
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/hero-observatory.svg?v=d960ea0" width="100%" alt="Dhairya T. — personal identity card" />
 
 <p>
 <a href="https://github.com/DT-09?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-C4A16A?style=flat-square&labelColor=111827" alt="Explore repositories" /></a>
@@ -53,7 +53,7 @@ Sales-operations software focused on helping businesses understand customers and
 <tr>
 <td align="center" bgcolor="#0D1118">
 <a href="https://github.com/DT-09">
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/profile-3d-contrib/profile-gitblock.svg" width="68%" alt="Three-dimensional GitHub contribution landscape" />
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/profile-3d-contrib/profile-gitblock.svg?v=d960ea0" width="68%" alt="Three-dimensional GitHub contribution landscape" />
 </a>
 </td>
 </tr>
