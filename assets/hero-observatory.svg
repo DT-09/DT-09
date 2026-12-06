@@ -1,55 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="480" viewBox="0 0 1400 480" role="img" aria-labelledby="title desc">
-<title id="title">Dhairya T. — Personal identity card</title>
-<desc id="desc">A professional digital identity card with structured personal details, a geometric orbital insignia, and restrained blue, red, gold, ivory and champagne accents.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="t d">
+<title id="t">Dhairya T. — Digital identity card</title>
+<desc id="d">A polished personal identity card with structured profile information, animated orbital geometry, and blue, coral, champagne and gold accents.</desc>
 <defs>
-  <linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111722"/><stop offset=".58" stop-color="#171b23"/><stop offset="1" stop-color="#20212a"/></linearGradient>
-  <linearGradient id="edge" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#8fbfe4"/><stop offset=".34" stop-color="#c9857d"/><stop offset=".68" stop-color="#c8a66f"/><stop offset="1" stop-color="#eee0c6"/></linearGradient>
-  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2dfb9"/><stop offset="1" stop-color="#a9824e"/></linearGradient>
-  <radialGradient id="halo"><stop stop-color="#86b7df" stop-opacity=".2"/><stop offset="1" stop-color="#86b7df" stop-opacity="0"/></radialGradient>
-  <pattern id="grain" width="70" height="70" patternUnits="userSpaceOnUse"><circle cx="8" cy="12" r=".7" fill="#f4e8d5" opacity=".15"/><circle cx="48" cy="43" r=".6" fill="#9fc7e8" opacity=".14"/></pattern>
-  <filter id="soft"><feGaussianBlur stdDeviation="22"/></filter>
-  <clipPath id="card"><rect x="24" y="24" width="1352" height="432" rx="26"/></clipPath>
+ <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#111923"/><stop offset=".55" stop-color="#171c25"/><stop offset="1" stop-color="#20232b"/></linearGradient>
+ <linearGradient id="trim"><stop stop-color="#91bfe2"/><stop offset=".32" stop-color="#d58c80"/><stop offset=".68" stop-color="#d7b77f"/><stop offset="1" stop-color="#eee2ce"/></linearGradient>
+ <linearGradient id="champagne" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5e6c9"/><stop offset="1" stop-color="#ad8958"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#83b8df" stop-opacity=".25"/><stop offset=".6" stop-color="#c9857d" stop-opacity=".09"/><stop offset="1" stop-color="#111923" stop-opacity="0"/></radialGradient>
+ <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r=".8" fill="#e8dfd0" opacity=".18"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="25"/></filter>
+ <clipPath id="clip"><rect x="26" y="24" width="1388" height="460" rx="30"/></clipPath>
 </defs>
-<rect width="1400" height="480" fill="#0b0e13"/>
-<g clip-path="url(#card)">
-  <rect x="24" y="24" width="1352" height="432" fill="url(#base)"/>
-  <rect x="24" y="24" width="1352" height="432" fill="url(#grain)"/>
-  <rect x="24" y="24" width="1352" height="5" fill="url(#edge)"/>
-  <ellipse cx="1110" cy="220" rx="300" ry="230" fill="url(#halo)" filter="url(#soft)"><animate attributeName="opacity" values=".55;1;.55" dur="9s" repeatCount="indefinite"/></ellipse>
-  <path d="M860 24V456" stroke="#c9b58f" stroke-opacity=".22"/>
-  <g font-family="Arial,sans-serif">
-    <text x="82" y="86" fill="#a9c2d7" font-size="12" letter-spacing="4">PERSONAL PROFILE</text>
-    <text x="1315" y="86" fill="#9b8c75" font-family="monospace" font-size="11" text-anchor="end" letter-spacing="2">PROFILE  /  2026</text>
-    <text x="80" y="190" fill="#f0e8dc" font-family="Georgia,serif" font-size="76" letter-spacing="-2">Dhairya T.</text>
-    <text x="84" y="228" fill="#c8a66f" font-family="monospace" font-size="15" letter-spacing="5">DT—09</text>
-    <path d="M82 257H790" stroke="#d7c5a4" stroke-opacity=".28"/>
-    <text x="84" y="294" fill="#8d9cac" font-size="10" letter-spacing="2.8">NATURE</text>
-    <text x="84" y="321" fill="#eee5d8" font-size="18">Curious · Observant · Imaginative · Persistent</text>
-    <text x="84" y="367" fill="#8d9cac" font-size="10" letter-spacing="2.8">INTERESTS</text>
-    <text x="84" y="394" fill="#eee5d8" font-size="18">Mathematics  /  Software  /  Engineering</text>
-    <text x="84" y="430" fill="#a8b5c1" font-size="12">“Somewhere, Something Incredible is waiting to be known.”</text>
-    <text x="910" y="112" fill="#a9c2d7" font-size="10" letter-spacing="3">AT A GLANCE</text>
-    <text x="910" y="161" fill="#8d9cac" font-size="10" letter-spacing="2.5">AGE</text>
-    <text x="910" y="198" fill="#f1e7d8" font-family="Georgia,serif" font-size="34">16</text>
-    <text x="1055" y="161" fill="#8d9cac" font-size="10" letter-spacing="2.5">APPROACH</text>
-    <text x="1055" y="190" fill="#f1e7d8" font-size="15">Learn deeply.</text>
-    <text x="1055" y="214" fill="#f1e7d8" font-size="15">Build thoughtfully.</text>
-    <text x="910" y="280" fill="#8d9cac" font-size="10" letter-spacing="2.5">IDENTIFIER</text>
-    <text x="910" y="316" fill="#f1e7d8" font-family="monospace" font-size="22" letter-spacing="2">DT-09 / IN</text>
-    <text x="910" y="390" fill="#8d9cac" font-size="10" letter-spacing="2">CURIOSITY IN MOTION</text>
-  </g>
-  <g transform="translate(1192 302)">
-    <circle r="105" fill="none" stroke="#9fc7e8" stroke-opacity=".22" stroke-width="1.5"/>
-    <circle r="82" fill="none" stroke="#c9857d" stroke-opacity=".4" stroke-dasharray="3 8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="50s" repeatCount="indefinite"/></circle>
-    <circle r="57" fill="none" stroke="#d4b47d" stroke-opacity=".72" stroke-width="1.5"/>
-    <path d="M0 -88V88M-88 0H88M-62 -62L62 62M62 -62L-62 62" stroke="#d8c7aa" stroke-opacity=".22"/>
-    <path d="M0 -43L13 -8L43 0L13 8L0 43L-13 8L-43 0L-13 -8Z" fill="none" stroke="url(#gold)" stroke-width="2"/>
-    <circle r="8" fill="#9fc7e8"><animate attributeName="r" values="6;9;6" dur="3.8s" repeatCount="indefinite"/></circle>
-    <circle cx="0" cy="-105" r="4" fill="#d98b7c"><animate attributeName="opacity" values=".3;1;.3" dur="4s" repeatCount="indefinite"/></circle>
-    <circle cx="105" cy="0" r="4" fill="#d8bb83"/>
-    <circle cx="-74" cy="74" r="4" fill="#9fc7e8"/>
-  </g>
-  <rect x="24" y="24" width="1352" height="432" rx="26" fill="none" stroke="#d8c7aa" stroke-opacity=".42"/>
-  <path d="M50 50H76M50 50V76M1350 50H1324M1350 50V76M50 430H76M50 430V404M1350 430H1324M1350 430V404" stroke="#d5b77f" stroke-opacity=".75" stroke-width="1.5"/>
+<rect width="1440" height="520" fill="#0b0e13"/>
+<g clip-path="url(#clip)">
+ <rect x="26" y="24" width="1388" height="460" rx="30" fill="url(#panel)"/>
+ <rect x="26" y="24" width="1388" height="460" fill="url(#dots)"/>
+ <rect x="26" y="24" width="1388" height="5" fill="url(#trim)"/>
+ <ellipse cx="1120" cy="245" rx="340" ry="290" fill="url(#aura)" filter="url(#blur)"><animate attributeName="opacity" values=".55;1;.55" dur="8s" repeatCount="indefinite"/></ellipse>
+ <path d="M850 24V484" stroke="#d9c8a9" stroke-opacity=".2"/>
+ <g font-family="Arial,sans-serif">
+  <text x="86" y="91" fill="#a9c6dc" font-size="12" letter-spacing="4">PERSONAL IDENTITY  /  001</text>
+  <text x="1350" y="91" fill="#9e927f" font-family="monospace" font-size="11" text-anchor="end" letter-spacing="2">DT—09  •  INDIA</text>
+  <text x="82" y="194" fill="#f2eadd" font-family="Georgia,serif" font-size="83" letter-spacing="-3">Dhairya T.</text>
+  <text x="87" y="235" fill="#d5b77f" font-family="monospace" font-size="15" letter-spacing="5">CURIOUS BY NATURE.</text>
+  <path d="M86 263H792" stroke="#c9b68f" stroke-opacity=".35"/>
+  <text x="88" y="302" fill="#8ea0b1" font-size="10" letter-spacing="2.8">AGE</text>
+  <text x="88" y="337" fill="#f0e8dc" font-family="Georgia,serif" font-size="29">16</text>
+  <text x="210" y="302" fill="#8ea0b1" font-size="10" letter-spacing="2.8">NATURE</text>
+  <text x="210" y="337" fill="#f0e8dc" font-size="18">Curious · Observant · Imaginative · Persistent</text>
+  <text x="88" y="390" fill="#8ea0b1" font-size="10" letter-spacing="2.8">INTERESTS</text>
+  <text x="88" y="420" fill="#f0e8dc" font-size="18">Mathematics  /  Software  /  Engineering</text>
+  <text x="88" y="458" fill="#b8c5d1" font-family="Georgia,serif" font-size="16" font-style="italic">“Somewhere, Something Incredible is waiting to be known.”</text>
+  <text x="906" y="100" fill="#a9c6dc" font-size="10" letter-spacing="3">A MIND IN MOTION</text>
+ </g>
+ <!-- abstract scientific illustration, not an avatar -->
+ <g transform="translate(1130 276)">
+  <circle r="176" fill="none" stroke="#8ebde0" stroke-opacity=".13" stroke-width="1"/>
+  <circle r="143" fill="none" stroke="#d58c80" stroke-opacity=".28" stroke-dasharray="3 10"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="68s" repeatCount="indefinite"/></circle>
+  <ellipse rx="120" ry="48" fill="none" stroke="#d8bb83" stroke-width="2" transform="rotate(-34)"/>
+  <ellipse rx="120" ry="48" fill="none" stroke="#8fbfe4" stroke-width="2" transform="rotate(48)"/>
+  <ellipse rx="120" ry="48" fill="none" stroke="#d58c80" stroke-width="2" transform="rotate(112)"/>
+  <circle r="57" fill="#1d2934" stroke="url(#champagne)" stroke-width="2"/>
+  <path d="M0 -37L11 -11L38 0L11 11L0 38L-11 11L-38 0L-11 -11Z" fill="none" stroke="url(#champagne)" stroke-width="2"/>
+  <circle r="8" fill="#f1dfbd"><animate attributeName="r" values="6;10;6" dur="3.4s" repeatCount="indefinite"/></circle>
+  <circle cx="0" cy="-120" r="6" fill="#8fbfe4"><animate attributeName="opacity" values=".35;1;.35" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="103" cy="60" r="6" fill="#d58c80"/>
+  <circle cx="-95" cy="74" r="5" fill="#d7b77f"/>
+  <path d="M-200 0H-160M160 0H200M0 -200V-160M0 160V200" stroke="#d9c8a9" stroke-opacity=".28"/>
+  <g transform="translate(145 -125)"><rect width="74" height="52" rx="10" fill="#243342" stroke="#8fbfe4" stroke-opacity=".7"/><path d="M14 35L27 21L39 29L58 12" fill="none" stroke="#8fbfe4" stroke-width="2"/><circle cx="58" cy="12" r="3" fill="#d58c80"/></g>
+  <g transform="translate(-218 118)"><rect width="82" height="56" rx="10" fill="#342b2b" stroke="#d58c80" stroke-opacity=".75"/><path d="M15 39L30 25L43 33L65 13" fill="none" stroke="#d58c80" stroke-width="2"/><circle cx="65" cy="13" r="3" fill="#d7b77f"/></g>
+ </g>
+ <path d="M26 24H1414V484H26Z" fill="none" stroke="#d8c8aa" stroke-opacity=".44"/>
+ <path d="M50 50H78M50 50V78M1390 50H1362M1390 50V78M50 458H78M50 458V430M1390 458H1362M1390 458V430" fill="none" stroke="url(#trim)" stroke-width="2"/>
 </g>
 </svg>
