@@ -56,7 +56,7 @@ Curious about how things work. Interested in turning good questions into useful 
 <tr>
 <td align="center" bgcolor="#0D1118">
 <a href="https://github.com/DT-09">
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/profile-3d-contrib/profile-gitblock.svg?v=ec53c88" width="72%" alt="Three-dimensional GitHub contribution landscape" />
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/profile-3d-contrib/profile-gitblock.svg?v=ec53c88" width="65%" alt="Three-dimensional GitHub contribution landscape" />
 </a>
 </td>
 </tr>
