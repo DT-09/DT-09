@@ -77,5 +77,5 @@
   <path d="M42 28H1558V572H42Z" fill="none" stroke="#f1dfbd" stroke-opacity=".1"><animate attributeName="stroke-opacity" values=".04;.18;.04" dur="8s" repeatCount="indefinite"/></path>
 </g>
 <text x="48" y="590" fill="#756a57" font-family="monospace" font-size="9" letter-spacing="2">DT—09  ·  A WORK IN PROGRESS</text>
-<text x="1552" y="590" text-anchor="end" fill="#756a57" font-family="monospace" font-size="9" letter-spacing="2">STAY A WHILE; THERE IS MUCH TO LEARN</text>
+<text x="1552" y="590" text-anchor="end" fill="#756a57" font-family="monospace" font-size="9" letter-spacing="2">STAY AWHILE; THERE IS MUCH TO LEARN</text>
 </svg>
