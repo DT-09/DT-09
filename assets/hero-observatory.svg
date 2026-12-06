@@ -1,26 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="t d">
-<title id="t">DT—09 · Dhairya</title>
-<desc id="d">A quiet architectural composition in charcoal and muted gold, with a monumental geometric doorway and fine orbital lines.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="440" viewBox="0 0 1600 440" role="img" aria-labelledby="title desc">
+<title id="title">Dhairya · DT—09 identity card</title>
+<desc id="desc">A dark, animated digital identity card for Dhairya, with a gold geometric monogram, fine technical lines and a moving scan light.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080807"/><stop offset=".58" stop-color="#17140F"/><stop offset="1" stop-color="#050505"/></linearGradient>
- <linearGradient id="gold" x2="1" y2="1"><stop stop-color="#F0D9AD"/><stop offset=".55" stop-color="#B58A50"/><stop offset="1" stop-color="#6F5230"/></linearGradient>
- <radialGradient id="haze"><stop stop-color="#B58A50" stop-opacity=".22"/><stop offset="1" stop-color="#B58A50" stop-opacity="0"/></radialGradient>
- <pattern id="grain" width="90" height="90" patternUnits="userSpaceOnUse"><circle cx="12" cy="17" r=".8" fill="#E9D7B8" opacity=".22"/><circle cx="68" cy="58" r=".6" fill="#E9D7B8" opacity=".16"/><circle cx="38" cy="82" r=".5" fill="#E9D7B8" opacity=".12"/></pattern>
+  <linearGradient id="back" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080807"/><stop offset=".52" stop-color="#17140f"/><stop offset="1" stop-color="#090807"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#242019"/><stop offset=".48" stop-color="#11100d"/><stop offset="1" stop-color="#1d1912"/></linearGradient>
+  <linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f0d9ad"/><stop offset=".48" stop-color="#b58a50"/><stop offset="1" stop-color="#72532f"/></linearGradient>
+  <linearGradient id="scan"><stop stop-color="#d9b77e" stop-opacity="0"/><stop offset=".5" stop-color="#e8d1a6" stop-opacity=".5"/><stop offset="1" stop-color="#d9b77e" stop-opacity="0"/></linearGradient>
+  <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#c6a16c" stroke-opacity=".08" stroke-width=".7"/></pattern>
+  <filter id="glow"><feGaussianBlur stdDeviation="7"/></filter>
+  <clipPath id="cardClip"><rect x="110" y="38" width="1380" height="364" rx="20"/></clipPath>
 </defs>
-<rect width="1600" height="440" fill="url(#bg)"/><rect width="1600" height="440" fill="url(#grain)"/>
-<ellipse cx="1280" cy="280" rx="420" ry="250" fill="url(#haze)"/>
-<g fill="none" stroke="url(#gold)" stroke-width="1.1" opacity=".78">
- <path d="M1000 440V0M1510 440V0M1000 0H1510M1080 440V80Q1080 0 1160 0H1430Q1510 0 1510 80V440"/>
- <path d="M930 0A330 330 0 0 1 1590 0M930 440A330 330 0 0 0 1590 440" opacity=".55"/>
- <path d="M1100 390H1500M1150 360H1450M1200 330H1400M1250 300H1350" opacity=".65"/>
- <path d="M0 350H1600" opacity=".18"/>
+<rect width="1600" height="440" fill="url(#back)"/>
+<path d="M0 370H1600M0 72H1600" stroke="#b58a50" stroke-opacity=".12"/>
+<g clip-path="url(#cardClip)">
+  <rect x="110" y="38" width="1380" height="364" rx="20" fill="url(#panel)"/>
+  <rect x="110" y="38" width="1380" height="364" fill="url(#grid)"/>
+  <ellipse cx="430" cy="190" rx="360" ry="240" fill="#b58a50" opacity=".07"/>
+  <ellipse cx="430" cy="190" rx="220" ry="180" fill="#d5b77e" opacity=".12" filter="url(#glow)"/>
+  <rect x="110" y="38" width="1380" height="364" fill="none" stroke="#c5a16b" stroke-opacity=".55"/>
+  <path d="M110 105H1490M110 342H1490" stroke="#c5a16b" stroke-opacity=".28"/>
+  <path d="M1170 38V402" stroke="#c5a16b" stroke-opacity=".28"/>
+  <g transform="translate(185 128)" fill="none" stroke="url(#metal)" stroke-width="2">
+    <path d="M0 56L54 0L108 56L54 112Z"/>
+    <path d="M0 56L54 28L108 56M54 0V112M0 56L54 84L108 56"/>
+    <circle cx="0" cy="56" r="4" fill="#d8bd8b"/><circle cx="54" cy="0" r="4" fill="#d8bd8b"/><circle cx="108" cy="56" r="4" fill="#d8bd8b"/><circle cx="54" cy="112" r="4" fill="#d8bd8b"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="335" y="91" fill="#bda47d" font-size="12" letter-spacing="5">PERSONAL IDENTIFICATION / 001</text>
+    <text x="335" y="190" fill="#eee1ca" font-family="Georgia, serif" font-size="76" letter-spacing="3">DHAIRYA</text>
+    <text x="339" y="235" fill="#c5a16b" font-size="20" letter-spacing="8">DT—09</text>
+    <path d="M335 260H1000" stroke="#b58a50" stroke-opacity=".65"/>
+    <text x="335" y="294" fill="#e2d4bb" font-size="14" letter-spacing="3">SOFTWARE  /  MATHEMATICS  /  ENGINEERING</text>
+    <text x="335" y="367" fill="#95866f" font-family="monospace" font-size="11" letter-spacing="2">INDEPENDENT BUILDER · PUBLIC PROFILE</text>
+    <text x="1220" y="91" fill="#bda47d" font-family="monospace" font-size="11" letter-spacing="3">IDENTITY</text>
+    <text x="1220" y="125" fill="#eee1ca" font-family="Georgia, serif" font-size="28">DT—09</text>
+    <text x="1220" y="168" fill="#95866f" font-family="monospace" font-size="10" letter-spacing="2">PROFILE INDEX</text>
+    <text x="1220" y="192" fill="#d5c09b" font-family="monospace" font-size="15">001 / 001</text>
+    <g transform="translate(1220 235)" fill="#b58a50">
+      <rect x="0" y="0" width="2" height="56"/><rect x="7" y="0" width="1" height="56"/><rect x="12" y="0" width="4" height="56"/><rect x="21" y="0" width="2" height="56"/><rect x="28" y="0" width="1" height="56"/><rect x="34" y="0" width="3" height="56"/><rect x="42" y="0" width="1" height="56"/><rect x="48" y="0" width="4" height="56"/><rect x="57" y="0" width="2" height="56"/><rect x="64" y="0" width="1" height="56"/><rect x="70" y="0" width="3" height="56"/><rect x="78" y="0" width="1" height="56"/><rect x="84" y="0" width="4" height="56"/><rect x="93" y="0" width="2" height="56"/>
+    </g>
+    <text x="1220" y="318" fill="#95866f" font-family="monospace" font-size="9" letter-spacing="2">D T 0 9</text>
+  </g>
+  <rect class="scan" x="110" y="38" width="130" height="364" fill="url(#scan)" opacity=".5">
+    <animate attributeName="x" values="-130;1490;-130" dur="8s" repeatCount="indefinite"/>
+  </rect>
+  <rect x="110" y="38" width="1380" height="364" fill="none" stroke="#e1c18b" stroke-opacity=".18">
+    <animate attributeName="stroke-opacity" values=".12;.48;.12" dur="5s" repeatCount="indefinite"/>
+  </rect>
 </g>
-<g fill="url(#gold)"><circle cx="112" cy="150" r="2"/><circle cx="960" cy="70" r="1.5"/><circle cx="1490" cy="92" r="2"/><circle cx="780" cy="370" r="1.3"/></g>
-<g font-family="Georgia, 'Times New Roman', serif" fill="#E9D7B8">
- <text x="112" y="194" font-size="106" letter-spacing="5">DT—09</text>
- <text x="118" y="244" font-size="23" letter-spacing="12" fill="#C5A779">D H A I R Y A</text>
- <text x="118" y="322" font-size="17" letter-spacing="5" fill="#C5A779">INDEPENDENT BUILDER · ENGINEER</text>
-</g>
-<path d="M118 272H720" stroke="#B58A50" stroke-width="1" opacity=".8"/>
-<g font-family="monospace" font-size="10" letter-spacing="3" fill="#8F806B"><text x="118" y="395">DT—09 / PERSONAL ENGINEERING PORTFOLIO</text><text x="1380" y="395">EST. 2026</text></g>
+<text x="112" y="426" fill="#796d5b" font-family="monospace" font-size="9" letter-spacing="2">DT—09  /  PERSONAL PROFILE</text>
+<text x="1488" y="426" text-anchor="end" fill="#796d5b" font-family="monospace" font-size="9" letter-spacing="2">IDENTITY CARD · 001</text>
 </svg>
