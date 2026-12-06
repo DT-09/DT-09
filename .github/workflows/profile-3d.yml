@@ -22,6 +22,26 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: DT-09
+      - name: Apply dark card styling
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          p = Path("profile-3d-contrib/profile-gitblock.svg")
+          s = p.read_text()
+          s = s.replace(".fill-bg { fill: #ffffff; }", ".fill-bg { fill: #0D1118; }")
+          s = s.replace(".stroke-bg { stroke: #ffffff; }", ".stroke-bg { stroke: #0D1118; }")
+          s = s.replace(".fill-fg { fill: #00000f; }", ".fill-fg { fill: #D8E0E8; }")
+          s = s.replace(".stroke-fg { stroke: #00000f; }", ".stroke-fg { stroke: #D8E0E8; }")
+          s = s.replace(".fill-strong { fill: #111133; }", ".fill-strong { fill: #D7C4A0; }")
+          s = s.replace(".fill-weak { fill: gray; }", ".fill-weak { fill: #8795A5; }")
+          s = s.replace(".stroke-weak { stroke: gray; }", ".stroke-weak { stroke: #8795A5; }")
+          s = s.replace('<rect x="0" y="0" width="1280" height="850" class="fill-bg"></rect>', '<rect x="0" y="0" width="1280" height="850" rx="34" fill="#0D1118" stroke="#354353" stroke-width="5"></rect>')
+          s = s.replace("stroke: #47a042;", "stroke: #9FC7E8;").replace("fill: #47a042;", "fill: #9FC7E8;")
+          s = s.replace("hsl(125, 52%, 50%)", "hsl(205, 58%, 52%)").replace("hsl(125, 52%, 10%)", "hsl(205, 58%, 12%)")
+          s = s.replace("rgb(43, 136, 51)", "rgb(48, 91, 124)").replace("rgb(9, 27, 10)", "rgb(7, 18, 28)")
+          s = s.replace("rgb(51, 162, 60)", "rgb(73, 130, 170)").replace("rgb(10, 32, 12)", "rgb(12, 25, 36)")
+          p.write_text(s)
+          PY
       - name: Commit generated SVGs
         run: |
           if [ -n "$(git status --porcelain)" ]; then
