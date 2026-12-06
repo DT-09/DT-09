@@ -47,12 +47,11 @@
   <text x="604" y="388" fill="#f0e8dc" font-size="19">Mathematics  ·  Engineering  ·  Software</text>
   <text x="402" y="426" fill="#8293a2" font-size="10" letter-spacing="2.5">CURRENT MODE</text>
   <g fill="#9fc5df" font-family="monospace" font-size="18" letter-spacing="2">
-   <text x="604" y="426" opacity="1">QUESTION</text>
-   <text x="604" y="426" opacity="0">INVESTIGATE</text>
-   <text x="604" y="426" opacity="0">DESIGN</text>
-   <text x="604" y="426" opacity="0">BUILD</text>
-   <text x="604" y="426" opacity="0">REFINE</text>
-   <animate id="cycle" attributeName="opacity" values="1;0;0;0;0;1" keyTimes="0;.18;.2;.4;.6;1" dur="10s" repeatCount="indefinite"/>
+   <text x="604" y="426">QUESTION<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.12;.2;.99;1" dur="10s" begin="0s" repeatCount="indefinite"/></text>
+   <text x="604" y="426" opacity="0">INVESTIGATE<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.12;.2;1" dur="10s" begin="2s" repeatCount="indefinite"/></text>
+   <text x="604" y="426" opacity="0">DESIGN<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.12;.2;1" dur="10s" begin="4s" repeatCount="indefinite"/></text>
+   <text x="604" y="426" opacity="0">BUILD<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.12;.2;1" dur="10s" begin="6s" repeatCount="indefinite"/></text>
+   <text x="604" y="426" opacity="0">REFINE<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.12;.2;1" dur="10s" begin="8s" repeatCount="indefinite"/></text>
   </g>
   <text x="1310" y="426" text-anchor="end" fill="#8293a2" font-family="monospace" font-size="10">ALWAYS IN PROGRESS</text>
  </g>
