@@ -1,231 +1,133 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/hero-observatory.svg" width="100%" alt="A custom orbital observatory in obsidian and amber, representing independent inquiry and computational systems." />
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/hero-observatory.svg" width="100%" alt="DT-09 — dark observatory-inspired engineering identity" />
 
-<p><img src="https://readme-typing-svg.demolab.com?font=Cormorant+Garamond&weight=500&size=31&duration=9000&pause=9000&color=F9AD6A&center=true&vCenter=true&width=1100&lines=%E2%80%9CSomewhere%2C+something+incredible+is+waiting+to+be+known.%E2%80%9D" alt="Somewhere, something incredible is waiting to be known." /></p>
+<br/>
 
-<p><sub>MATHEMATICS &nbsp;·&nbsp; COMPUTATION &nbsp;·&nbsp; ENGINEERING &nbsp;·&nbsp; SCIENTIFIC INQUIRY</sub></p>
+# DHAIRYA
+
+### Independent Builder · Engineer · Founder
+
+**Building useful technology. Turning ideas into working systems.**
 
 <p>
-<img src="https://img.shields.io/badge/THINK-QUESTION%20%E2%86%92%20MODEL-F9AD6A?style=flat-square&labelColor=030305" alt="Question to model" />
-<img src="https://img.shields.io/badge/BUILD-IMPLEMENT%20%E2%86%92%20VERIFY-D47A3B?style=flat-square&labelColor=030305" alt="Implement to verify" />
-<img src="https://img.shields.io/badge/APPROACH-EVIDENCE%20FIRST-F9AD6A?style=flat-square&labelColor=030305" alt="Evidence first" />
+  <a href="https://github.com/DT-09"><img src="https://img.shields.io/badge/GitHub-DT--09-171717?style=for-the-badge&logo=github&logoColor=F0D9B5" alt="GitHub DT-09" /></a>
+  <a href="https://github.com/DT-09?tab=repositories"><img src="https://img.shields.io/badge/Repositories-Explore-C18B55?style=for-the-badge&logo=github&logoColor=171717" alt="Explore repositories" /></a>
+</p>
+
+<p>
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=16&duration=3200&pause=1300&color=C9A879&center=true&vCenter=true&width=650&lines=Think+clearly.+Build+carefully.;Make+complexity+understandable.;Learn+by+building.+Improve+by+testing." alt="Think clearly. Build carefully." />
 </p>
 
 </div>
 
 ---
 
-## THE FIELD
+## About
 
-**I explore how things work, then build systems that make the answers testable.**
+I’m Dhairya — an independent builder interested in software, intelligent applications and the engineering behind useful products.
+
+I value clear reasoning, practical implementation and measurable progress. I prefer systems that can be inspected, tested and improved over ideas that merely sound impressive.
+
+**My approach:** understand the problem → design the mechanism → build → test → refine.
+
+## Current venture
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="100%" valign="top">
 
-**01 / UNDERSTAND**
+### [NODUS](https://github.com/NodusOfficial/Nodus)
 
-- Mathematics
-- Logic & probability
-- Scientific models
-- Abstract structures
+An AI-powered sales operations venture focused on helping businesses manage and improve their sales processes.
 
-</td>
-<td width="33%" valign="top">
+**Focus areas:** AI applications · Business software · Automation · Product engineering
 
-**02 / ENGINEER**
-
-- Algorithms
-- Software systems
-- Data & infrastructure
-- Low-level computing
-
-</td>
-<td width="33%" valign="top">
-
-**03 / VERIFY**
-
-- Tests & invariants
-- Reproducibility
-- Evidence & provenance
-- Failure analysis
+<a href="https://github.com/NodusOfficial/Nodus"><img src="https://img.shields.io/badge/Explore_NODUS-Repository-C18B55?style=flat-square&logo=github&logoColor=171717" alt="Explore NODUS repository" /></a>
 
 </td>
 </tr>
 </table>
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/topography.svg" width="100%" alt="A connected systems map of research nodes, coordinate lines and signals." />
-</div>
+## What I work with
 
-## 01 — SELECTED SYSTEMS
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,js,html,css,cpp,rust,sql,git,github,linux,cloudflare&perline=6" alt="Selected software and engineering technologies" />
+</p>
 
-*Different domains. A shared interest in structure, mechanisms and verifiable outcomes.*
+<sub>Selected technologies I work with or explore. Icons are not a proficiency ranking.</sub>
 
-| SYSTEM | DOMAIN | FOCUS |
-|:--|:--|:--|
-| [**NODUS**](https://github.com/DT-09/Nodus) | Commerce intelligence | Merchant performance, operational signals & decision support |
-| [**AI Assurance Infrastructure**](https://github.com/DT-09/ai-assurance-infrastructure) | AI assurance | Evaluation, boundaries & auditability |
-| [**ORTHEON**](https://github.com/DT-09/Ortheon) | Structural computation | Graphs, hypergraphs & relational systems |
-| [**VANTAGE**](https://github.com/DT-09/Vantage) | Workflow engineering | Deterministic execution, recovery & inspection |
-| [**STRATA**](https://github.com/DT-09/Strata) | Data engineering | Local analytical workflows & reproducible exploration |
-| [**LOTWISE**](https://github.com/DT-09/Lotwise) | Quality intelligence | Supplier evidence & specification comparison |
-| [**DealTie**](https://github.com/DT-09/DealTie) | Financial evidence | Traceable transaction-record reconciliation |
-| [**PHANTOM**](https://github.com/DT-09/Phantom) | Low-level systems | x86-64 assembly & constrained execution |
-| [**Migraven**](https://github.com/DT-09/Migraven) | Data migration | Migration comparison & verification |
-
-**Other explorations:** [Vesper](https://github.com/DT-09/Vesper) · [CommitmentGraph](https://github.com/DT-09/CommitmentGraph) · [DatasheetDelta](https://github.com/DT-09/DatasheetDelta) · [Aurelis Authority](https://github.com/DT-09/Aurelis-Authority) · [All repositories ↗](https://github.com/DT-09?tab=repositories)
-
-<sub>Projects are at different stages: research, concept, prototype and implementation. Each repository is the source of truth for its current capabilities, tests and limitations.</sub>
-
-## 02 — CONTRIBUTION TOPOLOGY
-
-**A three-dimensional view of public GitHub contribution activity.**
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/profile-3d-contrib/profile-night-view.svg" width="100%" alt="Three-dimensional GitHub contribution topology in a night theme." />
-<sub>CONTRIBUTION FIELD / GENERATED BY GITHUB ACTIONS</sub>
-</div>
-
-## 03 — TECHNICAL TOOLKIT
-
-*An evolving working set across languages, software, infrastructure and analytical methods. Inclusion indicates use, study or exploration—not equal proficiency.*
-
-### Programming languages
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=rust,go,c,cpp,python,java,kotlin,swift,ts,js,php,ruby,dart,lua&perline=7" alt="Rust, Go, C, C++, Python, Java, Kotlin, Swift, TypeScript, JavaScript, PHP, Ruby, Dart and Lua" />
-</div>
-
-**Also:** x86-64 Assembly · Bash · PowerShell · SQL · HTML · CSS · SCSS · Markdown · LaTeX · WebAssembly
-
-### Frameworks, runtimes & interfaces
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,deno,tauri,flutter,vite,actix,fastapi,flask&perline=8" alt="React, Next.js, Node.js, Deno, Tauri, Flutter, Vite, Actix, FastAPI and Flask" />
-</div>
-
-### Data, storage & infrastructure
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=sqlite,postgres,mysql,mongodb,redis,docker,linux,nginx&perline=8" alt="SQLite, PostgreSQL, MySQL, MongoDB, Redis, Docker, Linux and Nginx" />
-</div>
-
-**Also:** DuckDB · Data modelling · ETL concepts · Data lineage · Provenance · Local-first architecture
-
-### Cloud, tooling & delivery
-
-<div align="center">
-<img src="https://skillicons.dev/icons?i=git,github,githubactions,cloudflare,vercel,aws,azure,vscode&perline=8" alt="Git, GitHub, GitHub Actions, Cloudflare, Vercel, AWS, Azure and Visual Studio Code" />
-</div>
-
-**Also:** Cargo · CMake · CI/CD · Linux shell · API integration · Build systems · Deployment workflows
-
-### Engineering disciplines
-
-<table>
-<tr><td width="26%"><b>Mathematics</b></td><td>Discrete structures · Logic · Probability · Linear algebra · Calculus · Numerical methods</td></tr>
-<tr><td><b>Algorithms</b></td><td>Data structures · Graph algorithms · Search · Optimisation · Complexity</td></tr>
-<tr><td><b>Systems</b></td><td>Memory · Processes · Concurrency · Networking · Operating systems</td></tr>
-<tr><td><b>AI engineering</b></td><td>Model integration · Agent architecture · Tool boundaries · Evaluation · Assurance</td></tr>
-<tr><td><b>Formal methods</b></td><td>Specifications · Invariants · Proof-oriented reasoning · Formal verification</td></tr>
-<tr><td><b>Data engineering</b></td><td>SQL · Modelling · Transformation · Lineage · Integrity</td></tr>
-<tr><td><b>Verification</b></td><td>Unit & integration tests · Property-based testing · Deterministic replay · Hashing · Audit trails</td></tr>
-</table>
-
-## 04 — THE METHOD
+## GitHub activity
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/01-QUESTION-030305?style=for-the-badge&labelColor=D47A3B" alt="01 Question" />
-<img src="https://img.shields.io/badge/02-MODEL-030305?style=for-the-badge&labelColor=D47A3B" alt="02 Model" />
-<img src="https://img.shields.io/badge/03-BUILD-030305?style=for-the-badge&labelColor=D47A3B" alt="03 Build" />
-<img src="https://img.shields.io/badge/04-TEST-030305?style=for-the-badge&labelColor=D47A3B" alt="04 Test" />
-<img src="https://img.shields.io/badge/05-REFINE-030305?style=for-the-badge&labelColor=D47A3B" alt="05 Refine" />
+<a href="https://github.com/DT-09">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DT-09&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C9A879&icon_color=C18B55&text_color=D8D3CA&rank_icon=github" alt="GitHub account statistics" />
+</a>
+<a href="https://github.com/DT-09">
+  <img height="165" src="https://streak-stats.demolab.com?user=DT-09&hide_border=true&background=0D1117&ring=C18B55&fire=C9A879&currStreakLabel=C9A879&sideLabels=D8D3CA&dates=8B929E&currStreakNum=F0E8DA&sideNums=F0E8DA" alt="GitHub contribution streak" />
+</a>
+
+<br/>
+
+<a href="https://github.com/DT-09">
+  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=DT-09&bg_color=0D1117&color=D8D3CA&line=C18B55&point=E4C99F&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+</a>
 
 </div>
 
-- **Define the problem.** Separate observations, assumptions and unknowns.
-- **Make a model.** State inputs, outputs, constraints and invariants.
-- **Build the mechanism.** Turn the model into something executable.
-- **Try to break it.** Use edge cases, counterexamples and failure tests.
-- **Follow the evidence.** Keep what survives; revise what does not.
-
-## 05 — OPEN QUESTIONS
+## Principles
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-**MATHEMATICAL STRUCTURE**
+**01 — Clarity**
 
-Find representations that make hard problems tractable.
+Understand the problem before choosing a solution.
 
 </td>
 <td width="50%" valign="top">
 
-**AI ASSURANCE**
+**02 — Execution**
 
-Bound authority. Make behaviour inspectable.
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-**CAUSAL COMPUTATION**
-
-Make concurrent execution explainable and reproducible.
-
-</td>
-<td valign="top">
-
-**DATA INTEGRITY**
-
-Trace conclusions to sources and transformations.
+Turn ideas into working, testable software.
 
 </td>
 </tr>
 <tr>
-<td valign="top">
+<td width="50%" valign="top">
 
-**RESILIENT SYSTEMS**
+**03 — Evidence**
 
-Design for uncertainty, failure and limited resources.
+Prefer results that can be inspected and verified.
 
 </td>
-<td valign="top">
+<td width="50%" valign="top">
 
-**SCIENTIFIC LEARNING**
+**04 — Improvement**
 
-Turn curiosity into hypotheses, experiments and better models.
+Treat feedback and failure as engineering inputs.
 
 </td>
 </tr>
 </table>
 
-## 06 — WORKING PRINCIPLES
+## Explore
 
-| PRINCIPLE | IN PRACTICE |
-|:--|:--|
-| Mechanism over metaphor | Explain how it works |
-| Evidence over adjectives | Show what can be verified |
-| Boundaries over unchecked autonomy | Define what a system may do |
-| Clarity over ornament | Make complexity legible |
-| Curiosity with discipline | Ask, test, revise |
+<p align="center">
+  <a href="https://github.com/DT-09?tab=repositories"><img src="https://img.shields.io/badge/ALL_PROJECTS-171717?style=for-the-badge&logo=github&logoColor=C9A879" alt="All public projects" /></a>
+  <a href="https://github.com/DT-09?tab=stars"><img src="https://img.shields.io/badge/STARRED_REPOSITORIES-171717?style=for-the-badge&logo=github&logoColor=C9A879" alt="Starred repositories" /></a>
+</p>
 
-[Research programme](RESEARCH.md) · [Portfolio evidence standard](PORTFOLIO_STANDARD.md) · [Browse all repositories](https://github.com/DT-09?tab=repositories)
+<div align="center">
 
 ---
 
-<div align="center">
+### THINK INDEPENDENTLY. BUILD WITH PURPOSE.
 
-### THE UNKNOWN IS WORTH THE WORK.
+<sub>DHAIRYA · DT-09</sub>
 
-<p><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&size=14&duration=5600&pause=2600&color=F9AD6A&center=true&vCenter=true&width=900&lines=Ask+better+questions.+Build+clearer+models.;Follow+the+evidence.+Revise+the+idea.;Make+the+abstract+useful.;Leave+the+system+more+understandable+than+you+found+it." alt="Ask better questions. Build clearer models. Follow the evidence." /></p>
-
-<sub>DT—09 · INDEPENDENT INQUIRY / COMPUTATIONAL SYSTEMS</sub>
-<img src="https://capsule-render.vercel.app/api?type=waving&height=185&color=0:030305,38:161B26,72:D47A3B,100:030305&section=footer&animation=twinkling" width="100%" alt="Obsidian and amber footer." />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:0D1117,55:29231C,100:C18B55&section=footer" width="100%" alt="Obsidian and muted amber footer" />
 
 </div>
