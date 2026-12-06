@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="180" viewBox="0 0 1400 180" role="img" aria-labelledby="t d">
+<title id="t">Profile footer wave</title><desc id="d">Layered animated waves in midnight blue, muted coral and champagne.</desc>
+<defs><linearGradient id="a" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#28465f"/><stop offset=".5" stop-color="#72504d"/><stop offset="1" stop-color="#b18d5d"/></linearGradient><linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#182b3a"/><stop offset=".55" stop-color="#43353a"/><stop offset="1" stop-color="#766044"/></linearGradient></defs>
+<path d="M0 70C180 5 320 120 500 72S820 15 1000 72s260 30 400-22V180H0Z" fill="url(#a)" opacity=".72"><animate attributeName="d" dur="13s" repeatCount="indefinite" values="M0 70C180 5 320 120 500 72S820 15 1000 72s260 30 400-22V180H0Z;M0 90C180 125 320 20 500 80S820 120 1000 62s260 10 400 20V180H0Z;M0 70C180 5 320 120 500 72S820 15 1000 72s260 30 400-22V180H0Z"/></path>
+<path d="M0 105C200 45 320 145 520 100S850 45 1040 105s250 20 360-5V180H0Z" fill="url(#b)" opacity=".92"><animate attributeName="d" dur="17s" repeatCount="indefinite" values="M0 105C200 45 320 145 520 100S850 45 1040 105s250 20 360-5V180H0Z;M0 80C200 125 320 55 520 110S850 125 1040 80s250 45 360 0V180H0Z;M0 105C200 45 320 145 520 100S850 45 1040 105s250 20 360-5V180H0Z"/></path>
+<path d="M0 137C180 100 360 170 560 130S900 105 1080 140s220 5 320-12V180H0Z" fill="#101720"/>
+<path d="M0 136C180 99 360 169 560 129S900 104 1080 139s220 5 320-12" fill="none" stroke="#d7b77f" stroke-opacity=".55"/>
+</svg>
