@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/hero-observatory.svg?v=6ef5400" width="100%" alt="Dhairya T. — personal identity card" />
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/hero-observatory.svg?v=dc4f7e5" width="100%" alt="Dhairya T. — personal identity card" />
 
 <p>
 <a href="https://github.com/DT-09?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE-REPOSITORIES-C7A878?style=flat-square&labelColor=111923" alt="Explore repositories" /></a>
