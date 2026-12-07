@@ -40,6 +40,16 @@ jobs:
           s = s.replace("hsl(125, 52%, 50%)", "hsl(205, 58%, 52%)").replace("hsl(125, 52%, 10%)", "hsl(205, 58%, 12%)")
           s = s.replace("rgb(43, 136, 51)", "rgb(48, 91, 124)").replace("rgb(9, 27, 10)", "rgb(7, 18, 28)")
           s = s.replace("rgb(51, 162, 60)", "rgb(73, 130, 170)").replace("rgb(10, 32, 12)", "rgb(12, 25, 36)")
+          s = s.replace("hsl(242, 100%, 65%)", "hsl(205, 58%, 52%)").replace("hsl(242, 100%, 16%)", "hsl(205, 58%, 12%)")
+          s = s.replace("rgb(58, 54, 179)", "rgb(48, 91, 124)").replace("rgb(2, 0, 57)", "rgb(7, 18, 28)")
+          s = s.replace("rgb(69, 64, 213)", "rgb(73, 130, 170)").replace("rgb(2, 0, 68)", "rgb(12, 25, 36)")
+          s = s.replace(".cont-top-bg-0 { fill: #f8f8f8; }", ".cont-top-bg-0 { fill: #17212c; }")
+          s = s.replace(".cont-top-fg-0 { fill: #aaaaaa; }", ".cont-top-fg-0 { fill: #344354; }")
+          s = s.replace(".cont-right-bg-0 { fill: rgb(174, 174, 174); }", ".cont-right-bg-0 { fill: rgb(23, 33, 44); }")
+          s = s.replace(".cont-right-fg-0 { fill: rgb(119, 119, 119); }", ".cont-right-fg-0 { fill: rgb(52, 67, 84); }")
+          s = s.replace(".cont-left-bg-0 { fill: rgb(207, 207, 207); }", ".cont-left-bg-0 { fill: rgb(23, 33, 44); }")
+          s = s.replace(".cont-left-fg-0 { fill: rgb(142, 142, 142); }", ".cont-left-fg-0 { fill: rgb(52, 67, 84); }")
+          s = s.replace('<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850">', '<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850"><rect width="1280" height="850" rx="34" fill="#0D1118" stroke="#354353" stroke-width="5"/>')
           p.write_text(s)
           PY
       - name: Commit generated SVGs
