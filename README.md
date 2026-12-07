@@ -40,9 +40,7 @@ Sales-operations software exploring how businesses can understand customers and 
 <div align="center">
 
 <a href="https://github.com/DT-09"><img src="https://github-readme-stats.vercel.app/api?username=DT-09&show_icons=true&hide_border=true&bg_color=0D1118&title_color=E7C995&icon_color=9FC7E8&text_color=E3E6EA&rank_icon=github" height="145" alt="GitHub account statistics" /></a>
-<a href="https://github.com/DT-09"><img src="https://streak-stats.demolab.com?user=DT-09&hide_border=true&background=0D1118&ring=C99A61&fire=D98B7C&currStreakLabel=E7C995&sideLabels=B9C6D3&dates=8292A4&currStreakNum=F0E8DA&sideNums=F0E8DA" height="145" alt="Contribution streak" /></a>
-
-<a href="https://github.com/DT-09"><img src="https://github-readme-activity-graph.vercel.app/graph?username=DT-09&bg_color=0D1118&color=E7C995&line=9FC7E8&point=D98B7C&area=true&hide_border=true" width="88%" alt="Recent public activity" /></a>
+<a href="https://github.com/DT-09"><img src="https://github-readme-activity-graph.vercel.app/graph?username=DT-09&bg_color=0D1118&color=E7C995&line=9FC7E8&point=D98B7C&area=true&hide_border=true" width="82%" alt="Recent public activity" /></a>
 
 </div>
 
