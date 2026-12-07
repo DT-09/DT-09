@@ -14,7 +14,7 @@
 
 ## A little about me
 
-Curious about the laws beneath the world, the mathematics that describes them, and the systems people can build from those ideas. I value first-principles thinking, intellectual honesty and careful work.
+Primarily interested in physics: the laws beneath the natural world, and the mathematics that gives them form. Also drawn to engineering and software as ways to test ideas and build useful systems. I value first-principles thinking, intellectual honesty and careful work.
 
 <p align="center">
 <img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/field-notes.svg?v=20261207" width="100%" alt="Illustrated fields of inquiry: physics, mathematics, engineering and software" />
