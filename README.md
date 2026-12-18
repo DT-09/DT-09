@@ -37,7 +37,74 @@ The projects are grouped by the questions they investigate—not by fashionable 
 ## Selected work
 
 <!-- PORTFOLIO:START -->
-The curated project index is refreshed from repository metadata by GitHub Actions.
+### Selected systems
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DT-09/Ortheon">Ortheon</a></h3>
+<sub>Foundations · Rust · Research foundation</sub>
+<p><strong>Question</strong><br>Can graphs, hypergraphs and binary relations share rigorous computational infrastructure without losing their distinct semantics?</p>
+<p><strong>Contribution</strong><br>Typed structural models, deterministic validation and analysis, and content fingerprints.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DT-09/Vectrum">Vectrum</a></h3>
+<sub>Software systems · Rust · Working CLI and library</sub>
+<p><strong>Question</strong><br>When an interface changes, which declared consumers may be affected—and what can be concluded from structure alone?</p>
+<p><strong>Contribution</strong><br>Conservative compatibility classification, transitive dependency-impact analysis and evidence-bearing reports.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DT-09/Vantage">Vantage</a></h3>
+<sub>Systems engineering · Go · Working engine and tests</sub>
+<p><strong>Question</strong><br>How can a task graph execute concurrently while preserving deterministic planning and recoverable execution history?</p>
+<p><strong>Contribution</strong><br>DAG planning, bounded concurrency, registered handlers, cancellation and checksummed append-only journaling.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DT-09/Phantom">Phantom</a></h3>
+<sub>Low-level systems · x86-64 Assembly · Working passive analyzer</sub>
+<p><strong>Question</strong><br>How much useful network-capture analysis can be implemented without libc or a third-party runtime?</p>
+<p><strong>Contribution</strong><br>Bounded PCAP parsing, protocol classification, directional flow summaries and deterministic JSON output.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DT-09/Strata">Strata</a></h3>
+<sub>Data systems · TypeScript · Working browser application</sub>
+<p><strong>Question</strong><br>Can analytical pipelines be composed visually while execution and source data remain in the browser?</p>
+<p><strong>Contribution</strong><br>DuckDB-Wasm worker execution, graph planning, SQL nodes, multiset comparison and local recovery.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DT-09/ai-assurance-infrastructure">AI Assurance Infrastructure</a></h3>
+<sub>AI assurance · Python · Evaluation infrastructure</sub>
+<p><strong>Question</strong><br>How can an AI system's identity, authority, evidence and observed actions be evaluated independently of its claims?</p>
+<p><strong>Contribution</strong><br>A vendor-neutral protocol, deterministic policy evaluation, evidence provenance and runtime-control surfaces.</p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DT-09/Vesper">Vesper</a></h3>
+<sub>Learning systems · Web · Working learning environment</sub>
+<p><strong>Question</strong><br>What would learning look like if a question—not a fixed course—determined the path through concepts, evidence and experiments?</p>
+<p><strong>Contribution</strong><br>Editable inquiry paths, evidence-aware learning records, retrieval practice and transparent heuristic recommendations.</p>
+</td>
+<td width="50%" valign="top">
+<h3><a href="https://github.com/DT-09/CommitmentGraph">CommitmentGraph</a></h3>
+<sub>Evidence systems · Python · Working investigation workspace</sub>
+<p><strong>Question</strong><br>Can commitments, amendments, delivery events and source records be connected into an inspectable account of what happened?</p>
+<p><strong>Contribution</strong><br>Evidence-linked commitment records, deterministic investigations, provenance hashes and relationship graphs.</p>
+</td>
+</tr>
+</table>
+
+### Applied engineering
+
+- [NODUS](https://github.com/DT-09/Nodus) — operational intelligence for business commitments; early product.
+- [Caseweft](https://github.com/DT-09/Caseweft) — evidence-led investigation of accounts-receivable deductions.
+- [DealTie](https://github.com/DT-09/DealTie) — cross-document financial consistency review.
+- [Migraven](https://github.com/DT-09/Migraven) — source-row verification for data migrations.
+- [DatasheetDelta](https://github.com/DT-09/DatasheetDelta) — engineering revision comparison with source provenance.
 <!-- PORTFOLIO:END -->
 
 The questions and technical contributions are curated deliberately. Stars and last-push dates are fetched from GitHub; they are activity metadata, not measures of research quality.
