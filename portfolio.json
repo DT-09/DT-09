@@ -1,0 +1,100 @@
+{
+  "featured": [
+    {
+      "repo": "Ortheon",
+      "title": "A computational substrate for structural mathematics",
+      "field": "Foundations / Rust",
+      "question": "Can graphs, hypergraphs and binary relations share rigorous computational infrastructure without losing their distinct semantics?",
+      "contribution": "Typed structural models, deterministic validation and analysis, and content fingerprints.",
+      "stage": "Research foundation"
+    },
+    {
+      "repo": "Vectrum",
+      "title": "Compatibility analysis that follows dependency consequences",
+      "field": "Software systems / Rust",
+      "question": "When an interface changes, which declared consumers may be affected—and what can be concluded from structure alone?",
+      "contribution": "Conservative compatibility classification, transitive dependency-impact analysis and machine-readable evidence.",
+      "stage": "Working CLI and library"
+    },
+    {
+      "repo": "Vantage",
+      "title": "A fault-aware engine for bounded workflow execution",
+      "field": "Systems engineering / Go",
+      "question": "How can a task graph execute concurrently while preserving deterministic planning and recoverable execution history?",
+      "contribution": "DAG planning, bounded concurrency, registered handlers, cancellation and checksummed append-only journaling.",
+      "stage": "Working engine and tests"
+    },
+    {
+      "repo": "Phantom",
+      "title": "Offline packet analysis at the Linux syscall boundary",
+      "field": "Low-level systems / x86-64 Assembly",
+      "question": "How much useful network-capture analysis can be implemented without libc or a third-party runtime?",
+      "contribution": "Bounded PCAP parsing, protocol classification, directional flow summaries and deterministic JSON output.",
+      "stage": "Working passive analyzer"
+    },
+    {
+      "repo": "Strata",
+      "title": "A local-first visual environment for analytical SQL",
+      "field": "Data systems / TypeScript",
+      "question": "Can analytical pipelines be composed visually while execution and source data remain in the browser?",
+      "contribution": "DuckDB-Wasm worker execution, graph planning, SQL nodes, multiset comparison and local recovery.",
+      "stage": "Working browser application"
+    },
+    {
+      "repo": "ai-assurance-infrastructure",
+      "title": "Evidence and authority controls for autonomous AI",
+      "field": "AI assurance / Python",
+      "question": "How can an AI system's identity, authority, evidence and observed actions be evaluated independently of its claims?",
+      "contribution": "A vendor-neutral assurance protocol, deterministic policy evaluation, evidence provenance and runtime-control surfaces.",
+      "stage": "Evaluation infrastructure"
+    },
+    {
+      "repo": "Vesper",
+      "title": "An environment for learning through independent inquiry",
+      "field": "Learning systems / Web",
+      "question": "What would learning look like if a question—not a fixed course—determined the path through concepts, evidence and experiments?",
+      "contribution": "Editable inquiry paths, evidence-aware learning records, retrieval practice and transparent heuristic recommendations.",
+      "stage": "Working learning environment"
+    },
+    {
+      "repo": "CommitmentGraph",
+      "title": "Reconstructing obligations from fragmented business evidence",
+      "field": "Evidence systems / Python",
+      "question": "Can commitments, amendments, delivery events and source records be connected into an inspectable account of what happened?",
+      "contribution": "Evidence-linked commitment records, deterministic investigations, provenance hashes and relationship graphs.",
+      "stage": "Working investigation workspace"
+    }
+  ],
+  "applied": [
+    {
+      "repo": "Nodus",
+      "title": "Operational intelligence for business commitments",
+      "field": "Applied intelligence",
+      "stage": "Early product"
+    },
+    {
+      "repo": "Caseweft",
+      "title": "Evidence-led investigation of accounts-receivable deductions",
+      "field": "Financial operations",
+      "stage": "Controlled early release"
+    },
+    {
+      "repo": "DealTie",
+      "title": "Cross-document financial consistency review",
+      "field": "Financial diligence",
+      "stage": "Analyst workbench"
+    },
+    {
+      "repo": "Migraven",
+      "title": "Source-row verification for data migrations",
+      "field": "Data integrity",
+      "stage": "Evaluation-stage software"
+    },
+    {
+      "repo": "DatasheetDelta",
+      "title": "Engineering revision comparison with source provenance",
+      "field": "Engineering data",
+      "stage": "Working comparison tool"
+    }
+  ]
+}
