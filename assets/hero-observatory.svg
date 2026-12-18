@@ -1,56 +1,44 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="540" viewBox="0 0 1440 540" role="img" aria-labelledby="t d">
-<title id="t">Dhairya T. — identity card</title><desc id="d">A compact, animated scientific identity card with physics-inspired orbital geometry, identity details and a personal motto.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="500" viewBox="0 0 1440 500" role="img" aria-labelledby="title desc">
+<title id="title">DT—09 — independent research and engineering</title>
+<desc id="desc">A restrained charcoal and antique-gold identity graphic with an animated orbital instrument.</desc>
 <defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101923"/><stop offset=".55" stop-color="#1a2834"/><stop offset="1" stop-color="#25252a"/></linearGradient>
- <linearGradient id="trim"><stop stop-color="#8fc2e8"/><stop offset=".34" stop-color="#d88d7e"/><stop offset=".68" stop-color="#d7b77f"/><stop offset="1" stop-color="#eee4d2"/></linearGradient>
- <radialGradient id="aura"><stop stop-color="#6ca6d0" stop-opacity=".24"/><stop offset="1" stop-color="#6ca6d0" stop-opacity="0"/></radialGradient>
- <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#dce5ed" stroke-opacity=".045"/></pattern>
- <clipPath id="clip"><rect x="24" y="20" width="1392" height="500" rx="28"/></clipPath>
+ <linearGradient id="background" x2="1" y2="1"><stop stop-color="#090B0E"/><stop offset="1" stop-color="#171B20"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#8D7045"/><stop offset=".5" stop-color="#D0B27C"/><stop offset="1" stop-color="#8D7045"/></linearGradient>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#E8E5DD" stroke-opacity=".035"/></pattern>
+ <radialGradient id="glow"><stop stop-color="#C6A36A" stop-opacity=".15"/><stop offset="1" stop-color="#C6A36A" stop-opacity="0"/></radialGradient>
+ <clipPath id="clip"><rect x="18" y="18" width="1404" height="464" rx="20"/></clipPath>
 </defs>
-<rect width="1440" height="540" fill="#0b1016"/>
+<rect width="1440" height="500" fill="#090B0E"/>
 <g clip-path="url(#clip)">
- <rect x="24" y="20" width="1392" height="500" rx="28" fill="url(#bg)"/><rect x="24" y="20" width="1392" height="500" fill="url(#grid)"/>
- <rect x="24" y="20" width="1392" height="5" fill="url(#trim)"/><circle cx="1160" cy="220" r="300" fill="url(#aura)"/>
- <path d="M350 70V425M70 435H1370" stroke="#d9c9ac" stroke-opacity=".2"/>
- <g font-family="Arial,sans-serif">
-  <text x="72" y="76" fill="#9fc7e8" font-size="11" letter-spacing="4">PERSONAL FIELD RECORD</text>
-  <text x="1365" y="76" text-anchor="end" fill="#d7c39d" font-family="monospace" font-size="11" letter-spacing="3">DT—09 / 001</text>
- </g>
- <!-- Physics-inspired orbital instrument -->
- <g transform="translate(205 250)">
-  <circle r="142" fill="#172633" stroke="#7da9ca" stroke-opacity=".45"/>
-  <circle r="119" fill="none" stroke="#d7b77f" stroke-opacity=".7" stroke-width="1.5"/>
-  <ellipse rx="105" ry="42" fill="none" stroke="#9fc7e8" stroke-width="2" transform="rotate(-34)"/>
-  <ellipse rx="105" ry="42" fill="none" stroke="#d98b7c" stroke-opacity=".8" stroke-width="1.5" transform="rotate(48)"/>
-  <ellipse rx="105" ry="42" fill="none" stroke="#d7b77f" stroke-opacity=".7" stroke-width="1.5" transform="rotate(90)"/>
-  <circle r="8" fill="#f0dfbf"><animate attributeName="r" values="6;9;6" dur="3.5s" repeatCount="indefinite"/></circle>
-  <circle cx="91" cy="-52" r="5" fill="#9fc7e8"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle>
-  <path d="M-155 0H155M0 -155V155" stroke="#e4d7c2" stroke-opacity=".14" stroke-dasharray="3 8"/>
-  <text x="0" y="185" text-anchor="middle" fill="#a9c6dc" font-family="monospace" font-size="10" letter-spacing="3">PHYSICS · FIRST PRINCIPLES</text>
+ <rect x="18" y="18" width="1404" height="464" rx="20" fill="url(#background)"/>
+ <rect x="18" y="18" width="1404" height="464" fill="url(#grid)"/>
+ <rect x="18" y="18" width="1404" height="3" fill="url(#gold)"/>
+ <circle cx="1130" cy="230" r="320" fill="url(#glow)"/>
+ <path d="M365 68V425M70 425H1370" stroke="#C6A36A" stroke-opacity=".22"/>
+ <g transform="translate(190 235)" fill="none">
+  <circle r="130" stroke="#C6A36A" stroke-opacity=".72"/>
+  <circle r="108" stroke="#E8E5DD" stroke-opacity=".16" stroke-dasharray="2 8"/>
+  <ellipse rx="98" ry="39" stroke="#C6A36A" stroke-width="1.5" transform="rotate(-35)"/>
+  <ellipse rx="98" ry="39" stroke="#E8E5DD" stroke-opacity=".55" transform="rotate(55)"/>
+  <ellipse rx="98" ry="39" stroke="#C6A36A" stroke-opacity=".6" transform="rotate(90)"/>
+  <path d="M-145 0H145M0 -145V145" stroke="#E8E5DD" stroke-opacity=".14" stroke-dasharray="3 8"/>
+  <circle r="6" fill="#E8D3AC" stroke="none"><animate attributeName="r" values="5;7;5" dur="4s" repeatCount="indefinite"/></circle>
+  <g><circle cx="88" cy="-48" r="4" fill="#C6A36A" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></g>
  </g>
  <g font-family="Arial,sans-serif">
-  <text x="405" y="145" fill="#899bab" font-size="11" letter-spacing="3">NAME</text>
-  <text x="400" y="207" fill="#f2eadd" font-family="Georgia,serif" font-size="72">Dhairya T.</text>
-  <text x="405" y="244" fill="#d7b77f" font-family="monospace" font-size="12" letter-spacing="2.5">CURIOUS · OBSERVANT · IMAGINATIVE · PERSISTENT</text>
-  <path d="M405 270H1320" stroke="#d7c6a7" stroke-opacity=".25"/>
-  <text x="405" y="307" fill="#8293a2" font-size="10" letter-spacing="2">AGE</text><text x="405" y="336" fill="#f2eadd" font-family="monospace" font-size="19">16</text>
-  <text x="535" y="307" fill="#8293a2" font-size="10" letter-spacing="2">IDENTIFIER</text><text x="535" y="336" fill="#f2eadd" font-family="monospace" font-size="19">DT—09</text>
-  <text x="720" y="307" fill="#8293a2" font-size="10" letter-spacing="2">FIELDS OF INTEREST</text>
-  <text x="720" y="336" fill="#f2eadd" font-size="18">Physics · Mathematics · Engineering · Software</text>
-  <text x="405" y="390" fill="#8293a2" font-size="10" letter-spacing="2">IN MOTION</text>
-  <g fill="#9fc7e8" font-family="monospace" font-size="16" letter-spacing="2">
-   <text x="535" y="390">QUESTION<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.12;.2;.99;1" dur="12s" repeatCount="indefinite"/></text>
-   <text x="535" y="390" opacity="0">INVESTIGATE<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.12;.2;1" dur="12s" begin="2.4s" repeatCount="indefinite"/></text>
-   <text x="535" y="390" opacity="0">MODEL<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.12;.2;1" dur="12s" begin="4.8s" repeatCount="indefinite"/></text>
-   <text x="535" y="390" opacity="0">BUILD<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.12;.2;1" dur="12s" begin="7.2s" repeatCount="indefinite"/></text>
-   <text x="535" y="390" opacity="0">REFINE<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.12;.2;1" dur="12s" begin="9.6s" repeatCount="indefinite"/></text>
-  </g>
-  <text x="1320" y="390" text-anchor="end" fill="#8293a2" font-family="monospace" font-size="10">ALWAYS IN PROGRESS</text>
+  <text x="410" y="95" fill="#C6A36A" font-size="11" letter-spacing="4">INDEPENDENT RESEARCH &amp; ENGINEERING</text>
+  <text x="1365" y="95" text-anchor="end" fill="#89919B" font-family="monospace" font-size="11" letter-spacing="3">FIELD RECORD / 009</text>
+  <text x="405" y="205" fill="#E8E5DD" font-family="Georgia,serif" font-size="76" letter-spacing="-2">DT—09</text>
+  <text x="410" y="247" fill="#C6A36A" font-family="monospace" font-size="13" letter-spacing="3">INQUIRY  /  ENGINEERING  /  UNDERSTANDING</text>
+  <path d="M410 278H1335" stroke="#E8E5DD" stroke-opacity=".2"/>
+  <text x="410" y="324" fill="#89919B" font-size="11" letter-spacing="2">PRIMARY INTEREST</text>
+  <text x="410" y="355" fill="#E8E5DD" font-family="Georgia,serif" font-size="25">Physics and the mathematics beneath it.</text>
+  <text x="410" y="399" fill="#89919B" font-size="11" letter-spacing="2">METHOD</text>
+  <text x="520" y="399" fill="#E8E5DD" font-family="monospace" font-size="14" letter-spacing="2">QUESTION → MODEL → TEST → REFINE</text>
  </g>
- <rect x="70" y="454" width="1300" height="48" rx="12" fill="#0d141c" stroke="#d7b77f" stroke-opacity=".4"/>
- <rect x="70" y="454" width="4" height="48" rx="2" fill="url(#trim)"/>
- <text x="100" y="484" fill="#f2e8d8" font-family="Georgia,serif" font-size="21" font-style="italic">“Somewhere, Something Incredible is waiting to be known.”</text>
- <text x="1338" y="484" text-anchor="end" fill="#d7b77f" font-family="monospace" font-size="9" letter-spacing="2">STAY CURIOUS</text>
+ <rect x="70" y="442" width="1300" height="1" fill="#C6A36A" fill-opacity=".4"/>
+ <text x="70" y="466" fill="#89919B" font-family="monospace" font-size="10" letter-spacing="2">EVIDENCE OVER ASSERTION</text>
+ <text x="1370" y="466" text-anchor="end" fill="#89919B" font-family="monospace" font-size="10" letter-spacing="2">ALWAYS IN PROGRESS</text>
 </g>
-<rect x="24.5" y="20.5" width="1391" height="499" rx="28" fill="none" stroke="#d7c39d" stroke-opacity=".55"/>
+<rect x="18.5" y="18.5" width="1403" height="463" rx="20" fill="none" stroke="#C6A36A" stroke-opacity=".38"/>
 </svg>
