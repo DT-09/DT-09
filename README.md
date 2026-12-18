@@ -165,6 +165,14 @@ A compressed-air monitoring direction with canonical telemetry validation, trans
 
 [Full portfolio register, maturity audit and next engineering gates →](WORKS.md)
 
+## Portfolio observatory
+
+<p align="center">
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/portfolio-pulse.svg?v=20261218" width="100%" alt="Source-backed public repository activity observatory" />
+</p>
+
+<sub>GitHub Actions refreshes repository metadata daily. Activity counts are descriptive, not quality scores.</sub>
+
 ## The workshop
 
 <p align="center">
