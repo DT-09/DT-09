@@ -198,10 +198,10 @@ This is the complete first-pass register of the public project repositories visi
 
 | Repository | Portfolio role | First-pass status |
 |---|---|---|
-| [ai-continuity](https://github.com/DT-09/ai-continuity) | Continuity-oriented AI application | Code exists across application, frontend and tests, but its README is empty. Audit the actual user problem, entry points and test coverage before defining its public thesis. |
+| [ai-continuity](https://github.com/DT-09/ai-continuity) | AI provider dependency and fallback-readiness analysis | FastAPI deterministic heuristic engine, Pydantic validation, Next.js frontend and CI. README now documents the score weights and limits; next: validate the model against outage exercises and recovery evidence. |
 | [ai-assurance-infrastructure](https://github.com/DT-09/ai-assurance-infrastructure) | Vendor-neutral AI assurance protocol and control infrastructure | Substantial documented system. Needs independent protocol conformance, adversarial tests and external interoperability evidence. |
 | [Vesper](https://github.com/DT-09/Vesper) | Question-led adaptive learning environment | Documented static learning product. Needs learning-outcome evaluation, not more feature breadth. |
-| [LedgerTrace](https://github.com/DT-09/LedgerTrace) | Unresolved repository identity | Its README currently describes Caseweft, not LedgerTrace. This identity collision must be resolved before the repository is promoted or modified. |
+| [LedgerTrace](https://github.com/DT-09/LedgerTrace) | Unresolved repository identity | README and assets are Caseweft-branded despite the LedgerTrace repository name; a separate Caseweft repository also exists. Inspect code/history and determine whether this is a duplicate, misplaced project or distinct system before changing identity. |
 | [VentureLabs](https://github.com/DT-09/VentureLabs) | Evidence-led venture validation workspace | Working browser-local workflow documented. Needs usability tests with founders and evidence that its experiment discipline improves decisions. |
 | [IL-ROSSO](https://github.com/DT-09/IL-ROSSO) | Ferrari history and racing-culture atlas | Working editorial React application documented. Needs claim-by-claim source review and a carefully curated historical corpus. |
 | [AurelDesktop](https://github.com/DT-09/AurelDesktop) | Native Windows desktop companion | Standalone desktop widget documented. Needs installation, accessibility, multi-monitor and safe-restore verification. |
