@@ -1,132 +1,176 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/hero-observatory.svg?v=20261218" width="100%" alt="DT—09 — independent research and engineering" />
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/hero-observatory.svg?v=20261218-2" width="100%" alt="DT—09 — Dhairya T., independent research and engineering" />
 
 <h2>Dhairya T.</h2>
-<p><sub>Independent learner · Researcher in training · Builder</sub></p>
+<p><sub><strong>DT—09</strong> · Independent inquiry / research / engineering</sub></p>
 <p>
-<a href="https://github.com/DT-09?tab=repositories"><img src="https://img.shields.io/badge/WORKS-SELECTED_PROJECTS-C6A36A?style=flat-square&labelColor=11151D" alt="Selected projects" /></a>
-<a href="https://github.com/DT-09/DT-09/blob/main/WORKS.md"><img src="https://img.shields.io/badge/INDEX-RESEARCH_AND_ENGINEERING-E8E5DD?style=flat-square&labelColor=11151D" alt="Research and engineering index" /></a>
-<a href="https://github.com/DT-09"><img src="https://img.shields.io/badge/IDENTIFIER-DT--09-89919B?style=flat-square&labelColor=11151D" alt="DT—09" /></a>
+<a href="WORKS.md"><img src="https://img.shields.io/badge/PORTFOLIO-SELECTED_WORKS-C6A36A?style=flat-square&labelColor=090B0E" alt="Selected works" /></a>
+<a href="https://github.com/DT-09?tab=repositories"><img src="https://img.shields.io/badge/REPOSITORIES-EXPLORE-E8E5DD?style=flat-square&labelColor=090B0E" alt="Repositories" /></a>
+<a href="WORKS.md#research-method"><img src="https://img.shields.io/badge/METHOD-EVIDENCE_FIRST-89919B?style=flat-square&labelColor=090B0E" alt="Research method" /></a>
 </p>
 
 </div>
 
 ---
 
-## Inquiry, then implementation.
+<table>
+<tr>
+<td width="25%"><sub>PRIMARY LENS</sub><br/><strong>Physics</strong></td>
+<td width="25%"><sub>FORMAL LANGUAGE</sub><br/><strong>Mathematics</strong></td>
+<td width="25%"><sub>EXPLORATORY TOOL</sub><br/><strong>Computation</strong></td>
+<td width="25%"><sub>REALISATION</sub><br/><strong>Engineering</strong></td>
+</tr>
+</table>
 
-I am Dhairya T. I use **DT—09** as my working identity: a place to investigate difficult questions, build computational tools, and document what survives contact with evidence.
+## The work, in one view
 
-My starting point is physics. Mathematics gives precise form to questions; computation lets me model and test ideas; engineering turns useful understanding into systems that work.
+| Stage | Practice |
+|---|---|
+| **Investigate** | Frame a precise question and map what is already known. |
+| **Formalise** | State the model, assumptions, invariants and failure conditions. |
+| **Build** | Implement a working model, tool or experiment. |
+| **Test** | Use explicit cases, counterexamples and reproducible checks. |
+| **Publish** | Show the method, evidence, results and limitations. |
 
-This portfolio is not a catalogue of claimed expertise. It is a record of questions pursued, methods implemented, results inspected and limitations made explicit.
+<sub>This is a record of work in progress—not a claim of expertise. A project earns its place through a concrete artifact and inspectable evidence.</sub>
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/field-notes.svg?v=20261218" width="100%" alt="Physics, mathematics, computation and systems engineering" />
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/field-notes.svg?v=20261218-2" width="100%" alt="Four connected fields: physics, mathematics, computation and systems engineering" />
 </p>
-
-## A connected body of work
-
-The projects are grouped by the questions they investigate—not by fashionable technology labels.
-
-- **Foundations:** representations, formal structure, algorithms and dependable computation.
-- **Intelligence:** evidence, authority, inquiry and decision systems.
-- **Applied engineering:** financial operations, data integrity and operational software.
 
 ## Selected work
 
-<!-- PORTFOLIO:START -->
-### Selected systems
+The strongest projects are presented as questions with a technical answer—not as names with slogans.
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/DT-09/Ortheon">Ortheon</a></h3>
-<sub>Foundations · Rust · Research foundation</sub>
-<p><strong>Question</strong><br>Can graphs, hypergraphs and binary relations share rigorous computational infrastructure without losing their distinct semantics?</p>
-<p><strong>Contribution</strong><br>Typed structural models, deterministic validation and analysis, and content fingerprints.</p>
+
+### [ZODRECAS](https://github.com/DT-09/ZODRECAS)
+<sub>CONCURRENCY · CAUSAL REPLAY · RESEARCH PROTOTYPE</sub>
+
+**Can concurrent executions be replayed without imposing one artificial global event order?**
+
+Explores Causal Frontier Replay: record worker-local order and observed cross-worker dependencies as a partial order, then derive replay-ready frontiers. The hard problem is dependency completeness—not merely topologically sorting a graph.
+
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/DT-09/Vectrum">Vectrum</a></h3>
-<sub>Software systems · Rust · Working CLI and library</sub>
-<p><strong>Question</strong><br>When an interface changes, which declared consumers may be affected—and what can be concluded from structure alone?</p>
-<p><strong>Contribution</strong><br>Conservative compatibility classification, transitive dependency-impact analysis and evidence-bearing reports.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DT-09/Vantage">Vantage</a></h3>
-<sub>Systems engineering · Go · Working engine and tests</sub>
-<p><strong>Question</strong><br>How can a task graph execute concurrently while preserving deterministic planning and recoverable execution history?</p>
-<p><strong>Contribution</strong><br>DAG planning, bounded concurrency, registered handlers, cancellation and checksummed append-only journaling.</p>
-</td>
-<td width="50%" valign="top">
-<h3><a href="https://github.com/DT-09/Phantom">Phantom</a></h3>
-<sub>Low-level systems · x86-64 Assembly · Working passive analyzer</sub>
-<p><strong>Question</strong><br>How much useful network-capture analysis can be implemented without libc or a third-party runtime?</p>
-<p><strong>Contribution</strong><br>Bounded PCAP parsing, protocol classification, directional flow summaries and deterministic JSON output.</p>
+
+### [Ortheon](https://github.com/DT-09/Ortheon)
+<sub>MATHEMATICAL STRUCTURES · RUST · RESEARCH FOUNDATION</sub>
+
+**Can one computational foundation analyse different structures without erasing their semantics?**
+
+Typed graphs, native hypergraphs and finite relations; deterministic validation, traversal, connectivity, closure and optimisation baselines. Formal refinement of the Rust implementation remains open work.
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/DT-09/Strata">Strata</a></h3>
-<sub>Data systems · TypeScript · Working browser application</sub>
-<p><strong>Question</strong><br>Can analytical pipelines be composed visually while execution and source data remain in the browser?</p>
-<p><strong>Contribution</strong><br>DuckDB-Wasm worker execution, graph planning, SQL nodes, multiset comparison and local recovery.</p>
+
+### [AI Assurance Infrastructure](https://github.com/DT-09/ai-assurance-infrastructure)
+<sub>AI GOVERNANCE · PROTOCOL · CONTROL PLANE</sub>
+
+**How can an AI system's authority and behaviour be checked independently of what it claims?**
+
+A vendor-neutral assurance protocol, deterministic policy evaluation, evidence provenance, benchmark fixtures and runtime-control interfaces. A benchmark pass is not a safety certification.
+
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/DT-09/ai-assurance-infrastructure">AI Assurance Infrastructure</a></h3>
-<sub>AI assurance · Python · Evaluation infrastructure</sub>
-<p><strong>Question</strong><br>How can an AI system's identity, authority, evidence and observed actions be evaluated independently of its claims?</p>
-<p><strong>Contribution</strong><br>A vendor-neutral protocol, deterministic policy evaluation, evidence provenance and runtime-control surfaces.</p>
+
+### [Vectrum](https://github.com/DT-09/Vectrum)
+<sub>SOFTWARE COMPATIBILITY · RUST · CLI</sub>
+
+**What breaks when an interface evolves, and which declared consumers may be affected?**
+
+Structural contract comparison, conservative compatibility classification, dependency-graph impact analysis and machine-readable evidence. Runtime compatibility is outside the structural analysis contract.
+
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/DT-09/Vesper">Vesper</a></h3>
-<sub>Learning systems · Web · Working learning environment</sub>
-<p><strong>Question</strong><br>What would learning look like if a question—not a fixed course—determined the path through concepts, evidence and experiments?</p>
-<p><strong>Contribution</strong><br>Editable inquiry paths, evidence-aware learning records, retrieval practice and transparent heuristic recommendations.</p>
+
+### [Vantage](https://github.com/DT-09/Vantage)
+<sub>WORKFLOW RUNTIME · GO · DETERMINISTIC EXECUTION</sub>
+
+**Can a concurrent workflow engine preserve a verifiable execution history?**
+
+Deterministic DAG planning, bounded concurrency, registered handlers, cancellation and a checksummed append-only journal with fail-closed recovery.
+
 </td>
 <td width="50%" valign="top">
-<h3><a href="https://github.com/DT-09/CommitmentGraph">CommitmentGraph</a></h3>
-<sub>Evidence systems · Python · Working investigation workspace</sub>
-<p><strong>Question</strong><br>Can commitments, amendments, delivery events and source records be connected into an inspectable account of what happened?</p>
-<p><strong>Contribution</strong><br>Evidence-linked commitment records, deterministic investigations, provenance hashes and relationship graphs.</p>
+
+### [Strata](https://github.com/DT-09/Strata)
+<sub>DATA SYSTEMS · DUCKDB-WASM · VISUAL PIPELINES</sub>
+
+**Can analytical pipelines be composed visually while data stays in the browser?**
+
+Local file ingestion, worker-based SQL execution, graph validation, multiset comparison, pipeline export and browser-local recovery.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### [PHANTOM](https://github.com/DT-09/Phantom)
+<sub>LOW-LEVEL SYSTEMS · X86-64 ASSEMBLY · PASSIVE ANALYSIS</sub>
+
+**How much useful packet-capture analysis can be built without libc or a third-party runtime?**
+
+A bounded classic-PCAP analyzer using direct Linux syscalls, protocol classification, directional flow summaries and deterministic JSON output. It does not transmit packets.
+
+</td>
+<td width="50%" valign="top">
+
+### [AERIS](https://github.com/DT-09/Aeris)
+<sub>INDUSTRIAL INTELLIGENCE · TELEMETRY · EARLY SOFTWARE CORE</sub>
+
+**How can physical utility measurements become explainable operational findings?**
+
+A compressed-air monitoring direction with canonical telemetry validation, transparent excess-flow estimates and synthetic test streams. No hardware or field validation is claimed.
+
 </td>
 </tr>
 </table>
 
-### Applied engineering
+## Applied systems
 
-- [NODUS](https://github.com/DT-09/Nodus) — operational intelligence for business commitments; early product.
-- [Caseweft](https://github.com/DT-09/Caseweft) — evidence-led investigation of accounts-receivable deductions.
-- [DealTie](https://github.com/DT-09/DealTie) — cross-document financial consistency review.
-- [Migraven](https://github.com/DT-09/Migraven) — source-row verification for data migrations.
-- [DatasheetDelta](https://github.com/DT-09/DatasheetDelta) — engineering revision comparison with source provenance.
-<!-- PORTFOLIO:END -->
+| Project | Specific problem | Evidence boundary |
+|---|---|---|
+| [Migraven](https://github.com/DT-09/Migraven) | Compare source and target data exports by unique key and selected fields; preserve source-row evidence. | Exact comparison is not proof of business correctness. |
+| [DealTie](https://github.com/DT-09/DealTie) | Tie selected financial observations across CIM, QoE and valuation documents. | Analyst-confirmed observations; not an audit or valuation opinion. |
+| [DatasheetDelta](https://github.com/DT-09/DatasheetDelta) | Compare structured engineering parameters across document revisions with provenance. | Candidate differences; not a safety or compliance decision. |
+| [CommitmentGraph](https://github.com/DT-09/CommitmentGraph) | Connect obligations, events, evidence and review findings into an inspectable graph. | Deterministic review signals; not autonomous legal interpretation. |
+| [Vesper](https://github.com/DT-09/Vesper) | Turn learner questions into editable inquiry, learning, evidence and retrieval paths. | Recommendations are transparent heuristics, not validated mastery scores. |
+| [VentureLabs](https://github.com/DT-09/VentureLabs) | Turn a venture thesis into evidence records, pre-registered experiments and a decision brief. | Organises user-entered evidence; does not independently validate demand. |
+| [CRARD](https://github.com/DT-09/CRARD) | Prepare evidence-led product-security reporting case packs and SBOM triage. | Local tools and reviewer gates; not legal advice or a certification. |
+| [KERNIQ](https://github.com/DT-09/KERNIQ) | Help Shopify merchants reason about product affinity and contribution-aware cart offers. | Association is not causation; attributed revenue is not incremental revenue. |
+| [IL ROSSO](https://github.com/DT-09/IL-ROSSO) | Build a source-linked Ferrari history, machine, driver and race-culture atlas. | Independent editorial project; not affiliated with Ferrari. |
+| [AUREL Desktop](https://github.com/DT-09/AurelDesktop) | A standalone Windows desktop widget with system status, appearance controls and reversible cursor settings. | Desktop companion, not a Windows shell replacement. |
+| [Caseweft](https://github.com/DT-09/Caseweft) | Investigate accounts-receivable deductions with source-linked evidence and reviewer handoff. | Evaluation workbench; no customer-validated recovery claims. |
+| [NODUS](https://github.com/DT-09/Nodus) | Explore evidence-led business commitment and revenue execution. | Early product; capability claims must follow working demonstrations. |
+| [Shakespeare](https://github.com/DT-09/Shakespeare) | A small Shakespeare Programming Language implementation of Fibonacci as a stage play. | Source committed; runtime not yet verified. |
 
-The questions and technical contributions are curated deliberately. Stars and last-push dates are fetched from GitHub; they are activity metadata, not measures of research quality.
+## Research method
 
-[Read the full portfolio notes, methods and project boundaries →](WORKS.md)
+| Principle | Practice |
+|---|---|
+| First principles | Define the problem before selecting a tool. |
+| Formal clarity | State data models, assumptions, invariants and failure modes. |
+| Reproducibility | Provide runnable examples, tests and deterministic outputs where possible. |
+| Provenance | Keep results connected to inputs, source locations and methods. |
+| Falsifiability | Include counterexamples, negative cases and explicit limitations. |
+| Intellectual honesty | Separate implemented, experimental, planned and unverified work. |
 
-## Working principles
-
-1. **Question before implementation.** State the problem and why existing approaches are insufficient.
-2. **Make the model explicit.** Define data, assumptions, invariants and failure conditions.
-3. **Prefer deterministic foundations.** Use explicit rules where correctness must be inspectable; use learned systems where they add justified value.
-4. **Preserve provenance.** A result should point back to the inputs and method that produced it.
-5. **Test the boundary.** Document what the system does not establish.
-6. **Change the thesis when evidence demands it.** A failed hypothesis is useful when the failure is understood.
+[Full portfolio register, maturity audit and next engineering gates →](WORKS.md)
 
 ## The workshop
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,rust,go,cpp,js,ts,html,css,sql,git,github,linux&perline=6" alt="Tools used across current projects" />
+<img src="https://skillicons.dev/icons?i=python,rust,go,cpp,js,ts,html,css,sql,git,github,linux&perline=6" alt="Technologies used across projects" />
 </p>
-
-The toolkit follows the problem. These icons indicate technologies encountered in the work, not mastery claims.
+<sub>Tools encountered in current projects—not a proficiency ranking.</sub>
 
 ## Public activity
 
@@ -139,13 +183,13 @@ The toolkit follows the problem. These icons indicate technologies encountered i
 <summary>Contribution landscape</summary>
 <br />
 <div align="center">
-<a href="https://github.com/DT-09"><img src="https://raw.githubusercontent.com/DT-09/DT-09/main/profile-3d-contrib/profile-gitblock.svg?v=20261218" width="100%" alt="Contribution calendar visualisation" /></a>
+<a href="https://github.com/DT-09"><img src="https://raw.githubusercontent.com/DT-09/DT-09/main/profile-3d-contrib/profile-gitblock.svg?v=20261218-2" width="100%" alt="Contribution calendar visualisation" /></a>
 </div>
 </details>
 
 ---
 
 <div align="center">
-<sub>Dhairya T. · DT—09 · Independent inquiry, careful engineering, evidence over assertion</sub>
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/footer-wave.svg?v=20261218" width="100%" alt="" />
+<sub>Dhairya T. · DT—09 · Independent inquiry / careful engineering / evidence over assertion</sub>
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/footer-wave.svg?v=20261218-2" width="100%" alt="" />
 </div>
