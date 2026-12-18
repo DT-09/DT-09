@@ -114,6 +114,12 @@ A business operations system that turns sales data into evidence-backed prioriti
 
 **Next proof:** A complete end-to-end operating cycle on a realistic dataset, with measured detection quality, user-approved actions and independently inspectable outcomes.
 
+### [LedgerTrace](https://github.com/DT-09/LedgerTrace) — accounts-payable exception evidence
+
+A local-first AP workbench that compares supplier invoice lines with approved purchase orders and goods receipts, and can extend the evidence chain with supported payment, credit and PO-amendment records. It preserves source-row references, rule explanations and reviewable exception cases.
+
+**Next proof:** Validate matching and exception logic against a labelled invoice/PO/receipt corpus, measure false positives and misses, and keep the local-first data boundary explicit.
+
 ### [Caseweft](https://github.com/DT-09/Caseweft) — accounts-receivable deduction investigation
 
 A controlled AR workspace for validating deduction-register exports, reconciling linked invoice arithmetic, identifying inconsistent records and preparing evidence checklists.
@@ -201,7 +207,7 @@ This is the complete first-pass register of the public project repositories visi
 | [ai-continuity](https://github.com/DT-09/ai-continuity) | AI provider dependency and fallback-readiness analysis | FastAPI deterministic heuristic engine, Pydantic validation, Next.js frontend and CI. README now documents the score weights and limits; next: validate the model against outage exercises and recovery evidence. |
 | [ai-assurance-infrastructure](https://github.com/DT-09/ai-assurance-infrastructure) | Vendor-neutral AI assurance protocol and control infrastructure | Substantial documented system. Needs independent protocol conformance, adversarial tests and external interoperability evidence. |
 | [Vesper](https://github.com/DT-09/Vesper) | Question-led adaptive learning environment | Documented static learning product. Needs learning-outcome evaluation, not more feature breadth. |
-| [LedgerTrace](https://github.com/DT-09/LedgerTrace) | Unresolved repository identity | README and assets are Caseweft-branded despite the LedgerTrace repository name; a separate Caseweft repository also exists. Inspect code/history and determine whether this is a duplicate, misplaced project or distinct system before changing identity. |
+| [LedgerTrace](https://github.com/DT-09/LedgerTrace) | AP exception evidence control | README, product charter, public site and workbench now consistently identify LedgerTrace. It reconstructs PO-backed parked-invoice exceptions from invoice, PO, receipt and supported payment/credit/amendment exports. Keep its AP scope distinct from Caseweft's AR deduction workflow. |
 | [VentureLabs](https://github.com/DT-09/VentureLabs) | Evidence-led venture validation workspace | Working browser-local workflow documented. Needs usability tests with founders and evidence that its experiment discipline improves decisions. |
 | [IL-ROSSO](https://github.com/DT-09/IL-ROSSO) | Ferrari history and racing-culture atlas | Working editorial React application documented. Needs claim-by-claim source review and a carefully curated historical corpus. |
 | [AurelDesktop](https://github.com/DT-09/AurelDesktop) | Native Windows desktop companion | Standalone desktop widget documented. Needs installation, accessibility, multi-monitor and safe-restore verification. |
@@ -229,7 +235,7 @@ The profile repository `DT-09/DT-09` is the portfolio index itself and is not co
 
 Three problems should be fixed before adding more projects:
 
-1. **LedgerTrace / Caseweft collision:** LedgerTrace's README identifies itself as Caseweft. The Caseweft repository also has its own product definition, and its README describes an AP exception workbench rather than the AR deduction direction previously associated with the name. Inspect code and history before deciding whether to consolidate, rename or separate these repositories.
+1. **LedgerTrace / Caseweft differentiation:** this identity collision is now corrected. LedgerTrace is the AP exception evidence workbench; Caseweft is the AR deduction investigation and recovery-preparation workspace. Keep their buyers, data models, workflows and public positioning distinct.
 2. **Aurelis / AI Assurance Infrastructure overlap:** both concern AI authority and assurance. Define a clear boundary: one should be the concrete authority-enforcement product; the other should be the interoperable protocol, benchmark and infrastructure—or consolidate duplicated code and docs.
 3. **ai-continuity / AVIA:** neither should be promoted by title alone. Inspect the implementation, define one narrow user problem and produce a clean, runnable proof.
 
