@@ -1,30 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-labelledby="t d">
-<title id="t">Fields of inquiry</title><desc id="d">An illustrated field notebook led by physics, alongside mathematics, engineering and software.</desc>
-<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#111b26"/><stop offset=".58" stop-color="#192b39"/><stop offset="1" stop-color="#29252a"/></linearGradient><linearGradient id="edge"><stop stop-color="#8fc2e8"/><stop offset=".5" stop-color="#d7b77f"/><stop offset="1" stop-color="#d98b7c"/></linearGradient></defs>
-<rect x="2" y="2" width="1196" height="296" rx="24" fill="url(#bg)" stroke="#647487" stroke-opacity=".5"/><rect x="2" y="2" width="1196" height="4" rx="2" fill="url(#edge)"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-labelledby="title desc">
+<title id="title">Fields of inquiry</title>
+<desc id="desc">Physics, mathematics, computation and systems engineering, presented as connected fields of inquiry.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B0E12"/><stop offset="1" stop-color="#171B20"/></linearGradient><linearGradient id="gold"><stop stop-color="#8D7045"/><stop offset=".5" stop-color="#D0B27C"/><stop offset="1" stop-color="#8D7045"/></linearGradient></defs>
+<rect x="2" y="2" width="1196" height="276" rx="18" fill="url(#bg)" stroke="#C6A36A" stroke-opacity=".35"/>
+<rect x="2" y="2" width="1196" height="3" rx="2" fill="url(#gold)"/>
 <g font-family="Arial,sans-serif">
- <g transform="translate(35 28)">
-  <rect width="535" height="244" rx="18" fill="#203342" stroke="#8fc2e8" stroke-opacity=".65"/>
-  <g transform="translate(126 116)" fill="none">
-   <circle r="77" stroke="#d7b77f" stroke-opacity=".75"/><ellipse rx="69" ry="27" stroke="#9fc7e8" stroke-width="2" transform="rotate(-34)"/><ellipse rx="69" ry="27" stroke="#d98b7c" stroke-width="1.5" transform="rotate(55)"/>
-   <circle r="7" fill="#f0dfbf" stroke="none"/><path d="M-90 0H90M0 -90V90" stroke="#dbe4ed" stroke-opacity=".28" stroke-dasharray="3 7"/>
-   <circle cx="59" cy="-38" r="5" fill="#9fc7e8" stroke="none"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="14s" repeatCount="indefinite"/></circle>
-  </g>
-  <text x="235" y="92" fill="#f1e9dc" font-family="Georgia,serif" font-size="32">Physics</text>
-  <text x="237" y="123" fill="#9fc7e8" font-size="13" letter-spacing="1.5">THE NATURAL WORLD</text>
-  <text x="237" y="159" fill="#c4ced8" font-size="14">Matter · Energy · Space · Time</text>
-  <text x="237" y="186" fill="#c4ced8" font-size="14">Fields · Information · Foundations</text>
-  <text x="237" y="218" fill="#d7b77f" font-family="monospace" font-size="10" letter-spacing="2">PRIMARY FIELD</text>
+ <rect x="26" y="25" width="548" height="230" rx="13" fill="#11151B" stroke="#C6A36A" stroke-opacity=".55"/>
+ <g transform="translate(145 140)" fill="none" stroke="#C6A36A">
+  <circle r="76" stroke-opacity=".8"/><circle r="57" stroke="#E8E5DD" stroke-opacity=".2" stroke-dasharray="2 7"/>
+  <ellipse rx="67" ry="25" transform="rotate(-35)"/><ellipse rx="67" ry="25" transform="rotate(55)" stroke="#E8E5DD" stroke-opacity=".65"/>
+  <path d="M-85 0H85M0 -85V85" stroke="#E8E5DD" stroke-opacity=".2" stroke-dasharray="3 7"/>
+  <circle r="5" fill="#E8D3AC" stroke="none"/>
+  <circle cx="59" cy="-33" r="4" fill="#C6A36A" stroke="none"><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="18s" repeatCount="indefinite"/></circle>
  </g>
- <g transform="translate(600 28)">
-  <rect width="565" height="108" rx="15" fill="#18232e" stroke="#d7b77f" stroke-opacity=".45"/>
-  <g transform="translate(52 54)" fill="none" stroke="#d7b77f"><path d="M-28 0H28M0 -28V28M-20 -20L20 20M20 -20L-20 20"/><circle r="23" stroke="#9fc7e8"/></g>
-  <text x="105" y="48" fill="#f1e9dc" font-family="Georgia,serif" font-size="23">Mathematics</text><text x="105" y="75" fill="#aebdca" font-size="13">Structure · Proof · Abstraction</text>
-  <rect y="126" width="270" height="118" rx="15" fill="#18232e" stroke="#9fc7e8" stroke-opacity=".45"/>
-  <g transform="translate(50 184)" fill="none" stroke="#9fc7e8" stroke-width="1.6"><path d="M-25 0L0 -35L25 0L0 35Z M-25 0H25M0 -35V35"/></g>
-  <text x="94" y="179" fill="#f1e9dc" font-family="Georgia,serif" font-size="19">Engineering</text><text x="94" y="204" fill="#aebdca" font-size="12">Design · Systems</text>
-  <rect x="295" y="126" width="270" height="118" rx="15" fill="#18232e" stroke="#d98b7c" stroke-opacity=".5"/>
-  <g transform="translate(340 184)" fill="none" stroke="#d98b7c" stroke-width="2"><rect x="-22" y="-23" width="44" height="46" rx="6"/><path d="M-12 -10H12M-12 0H8M-12 10H12"/></g>
-  <text x="384" y="179" fill="#f1e9dc" font-family="Georgia,serif" font-size="19">Software</text><text x="384" y="204" fill="#aebdca" font-size="12">Logic · Creation</text>
+ <text x="250" y="104" fill="#E8E5DD" font-family="Georgia,serif" font-size="32">Physics</text>
+ <text x="252" y="132" fill="#C6A36A" font-size="12" letter-spacing="2">PRIMARY FIELD</text>
+ <text x="252" y="169" fill="#A5ADB6" font-size="14">Matter · Energy · Space · Time</text>
+ <text x="252" y="195" fill="#A5ADB6" font-size="14">Quantum theory · Relativity · Foundations</text>
+ <text x="252" y="226" fill="#89919B" font-family="monospace" font-size="10" letter-spacing="1.5">UNDERSTAND THE NATURAL WORLD</text>
+ <g>
+  <rect x="596" y="25" width="578" height="69" rx="11" fill="#11151B" stroke="#C6A36A" stroke-opacity=".4"/>
+  <path d="M626 60h45m-22-22v45m-16-38 32 32m0-32-32 32" stroke="#C6A36A" stroke-width="1.2" fill="none"/>
+  <text x="700" y="55" fill="#E8E5DD" font-family="Georgia,serif" font-size="23">Mathematics</text><text x="700" y="76" fill="#89919B" font-size="12">Structure · Proof · Modelling</text>
+  <rect x="596" y="109" width="278" height="146" rx="11" fill="#11151B" stroke="#E8E5DD" stroke-opacity=".22"/>
+  <path d="M630 174l18-29 18 29-18 29zM630 174h36M648 145v58" stroke="#C6A36A" fill="none"/>
+  <text x="682" y="169" fill="#E8E5DD" font-family="Georgia,serif" font-size="20">Computation</text><text x="682" y="194" fill="#89919B" font-size="12">Algorithms · Models</text>
+  <rect x="896" y="109" width="278" height="146" rx="11" fill="#11151B" stroke="#E8E5DD" stroke-opacity=".22"/>
+  <rect x="926" y="151" width="42" height="42" rx="5" stroke="#C6A36A" fill="none"/><path d="M936 162h22m-22 9h22m-22 9h14" stroke="#C6A36A"/>
+  <text x="982" y="169" fill="#E8E5DD" font-family="Georgia,serif" font-size="20">Systems</text><text x="982" y="194" fill="#89919B" font-size="12">Architecture · Engineering</text>
  </g>
-</g></svg>
+</g>
+</svg>
