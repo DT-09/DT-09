@@ -2,9 +2,12 @@
 
 <img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/hero-observatory.svg?v=20261218" width="100%" alt="DT—09 — independent research and engineering" />
 
+<h2>Dhairya T.</h2>
+<p><sub>Independent learner · Researcher in training · Builder</sub></p>
 <p>
-<a href="https://github.com/DT-09?tab=repositories"><img src="https://img.shields.io/badge/WORKS-PUBLIC_REPOSITORIES-C7A878?style=flat-square&labelColor=111923" alt="Explore public repositories" /></a>
-<a href="https://github.com/DT-09"><img src="https://img.shields.io/badge/IDENTITY-DT--09-9FC7E8?style=flat-square&labelColor=111923" alt="DT—09" /></a>
+<a href="https://github.com/DT-09?tab=repositories"><img src="https://img.shields.io/badge/WORKS-SELECTED_PROJECTS-C6A36A?style=flat-square&labelColor=11151D" alt="Selected projects" /></a>
+<a href="https://github.com/DT-09/DT-09/blob/main/WORKS.md"><img src="https://img.shields.io/badge/INDEX-RESEARCH_AND_ENGINEERING-E8E5DD?style=flat-square&labelColor=11151D" alt="Research and engineering index" /></a>
+<a href="https://github.com/DT-09"><img src="https://img.shields.io/badge/IDENTIFIER-DT--09-89919B?style=flat-square&labelColor=11151D" alt="DT—09" /></a>
 </p>
 
 </div>
@@ -13,74 +16,69 @@
 
 ## Inquiry, then implementation.
 
-I am an independent learner and builder interested in understanding how the world works—and in turning precise ideas into working systems.
+I am Dhairya T. I use **DT—09** as my working identity: a place to investigate difficult questions, build computational tools, and document what survives contact with evidence.
 
-My starting point is physics. Mathematics provides the language; computation provides a means to model, test and explore; engineering turns understanding into things that work.
+My starting point is physics. Mathematics gives precise form to questions; computation lets me model and test ideas; engineering turns useful understanding into systems that work.
 
-I care about clear reasoning, reproducible work, honest uncertainty and the distance between an elegant idea and a verified result.
+This portfolio is not a catalogue of claimed expertise. It is a record of questions pursued, methods implemented, results inspected and limitations made explicit.
 
 <p align="center">
-<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/field-notes.svg?v=20261218" width="100%" alt="Fields of inquiry: physics, mathematics, computation and systems engineering" />
+<img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/field-notes.svg?v=20261218" width="100%" alt="Physics, mathematics, computation and systems engineering" />
 </p>
 
-## Fields of inquiry
+## A connected body of work
 
-| Field | Questions and methods |
-|---|---|
-| **Physics** | Quantum mechanics, relativity, quantum information and the foundations of physical theory. |
-| **Mathematics** | Calculus, linear algebra, probability, modelling and the structures behind physical laws. |
-| **Computation & AI** | Algorithms, intelligent agents, computational models and the design of useful AI systems. |
-| **Systems engineering** | Operating systems, software architecture, infrastructure and dependable tools. |
+The projects are grouped by the questions they investigate—not by fashionable technology labels.
 
-These are areas of study and investigation—not claims of expertise. The work should show what has actually been learned, built and verified.
+- **Foundations:** representations, formal structure, algorithms and dependable computation.
+- **Intelligence:** evidence, authority, inquiry and decision systems.
+- **Applied engineering:** financial operations, data integrity and operational software.
 
 ## Selected work
 
-A short index of projects and experiments will live here as they become substantial enough to document.
+<!-- PORTFOLIO:START -->
+The curated project index is refreshed from repository metadata by GitHub Actions.
+<!-- PORTFOLIO:END -->
 
-- **[Public repositories](https://github.com/DT-09?tab=repositories)** — source code, prototypes and technical experiments.
-- **[Research and engineering notes](https://github.com/DT-09?tab=repositories&type=source)** — explanations, methods and implementation records as they are published.
+The questions and technical contributions are curated deliberately. Stars and last-push dates are fetched from GitHub; they are activity metadata, not measures of research quality.
 
-## How I work
+[Read the full portfolio notes, methods and project boundaries →](WORKS.md)
 
-- **Start with the question.** Define the problem before choosing a tool.
-- **Build from fundamentals.** Prefer understanding over cargo-cult implementation.
-- **Make claims testable.** Separate observation, inference, hypothesis and speculation.
-- **Show the work.** Document methods, assumptions, evidence and limitations.
-- **Revise when evidence changes.** A correction is progress, not a defect.
+## Working principles
+
+1. **Question before implementation.** State the problem and why existing approaches are insufficient.
+2. **Make the model explicit.** Define data, assumptions, invariants and failure conditions.
+3. **Prefer deterministic foundations.** Use explicit rules where correctness must be inspectable; use learned systems where they add justified value.
+4. **Preserve provenance.** A result should point back to the inputs and method that produced it.
+5. **Test the boundary.** Document what the system does not establish.
+6. **Change the thesis when evidence demands it.** A failed hypothesis is useful when the failure is understood.
 
 ## The workshop
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=python,js,ts,html,css,cpp,rust,sql,git,github,linux,cloudflare&perline=6" alt="Technologies and tools used across projects" />
+<img src="https://skillicons.dev/icons?i=python,rust,go,cpp,js,ts,html,css,sql,git,github,linux&perline=6" alt="Tools used across current projects" />
 </p>
 
-This is a working toolkit, not a proficiency ranking. The relevant tool depends on the problem.
+The toolkit follows the problem. These icons indicate technologies encountered in the work, not mastery claims.
 
-## Current activity
+## Public activity
 
 <div align="center">
-
-<a href="https://github.com/DT-09"><img src="https://github-readme-stats.vercel.app/api?username=DT-09&show_icons=true&hide_border=true&bg_color=0D1118&title_color=E7C995&icon_color=9FC7E8&text_color=E3E6EA&rank_icon=github" height="150" alt="GitHub account statistics" /></a>
-
-<a href="https://github.com/DT-09"><img src="https://github-readme-activity-graph.vercel.app/graph?username=DT-09&bg_color=0D1118&color=E7C995&line=9FC7E8&point=D98B7C&area=true&hide_border=true" width="96%" alt="Public contribution activity over time" /></a>
-
+<a href="https://github.com/DT-09"><img src="https://github-readme-stats.vercel.app/api?username=DT-09&show_icons=true&hide_border=true&bg_color=090B0E&title_color=C6A36A&icon_color=C6A36A&text_color=E8E5DD&rank_icon=github" height="150" alt="GitHub account statistics" /></a>
+<a href="https://github.com/DT-09"><img src="https://github-readme-activity-graph.vercel.app/graph?username=DT-09&bg_color=090B0E&color=E8E5DD&line=C6A36A&point=E8E5DD&area=true&hide_border=true" width="96%" alt="Public contribution activity" /></a>
 </div>
 
 <details>
-<summary>Contribution calendar</summary>
+<summary>Contribution landscape</summary>
 <br />
 <div align="center">
-<a href="https://github.com/DT-09"><img src="https://raw.githubusercontent.com/DT-09/DT-09/main/profile-3d-contrib/profile-gitblock.svg?v=20261218" width="100%" alt="Three-dimensional contribution calendar" /></a>
+<a href="https://github.com/DT-09"><img src="https://raw.githubusercontent.com/DT-09/DT-09/main/profile-3d-contrib/profile-gitblock.svg?v=20261218" width="100%" alt="Contribution calendar visualisation" /></a>
 </div>
 </details>
 
 ---
 
 <div align="center">
-
-<sub>Independent inquiry · Careful engineering · Evidence over assertion</sub>
-
+<sub>Dhairya T. · DT—09 · Independent inquiry, careful engineering, evidence over assertion</sub>
 <img src="https://raw.githubusercontent.com/DT-09/DT-09/main/assets/footer-wave.svg?v=20261218" width="100%" alt="" />
-
 </div>
