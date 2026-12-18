@@ -188,3 +188,62 @@ A portfolio becomes distinctive when its projects accumulate evidence and build 
 
 *Dhairya T. · DT—09*  
 *Questions first. Models explicit. Results inspectable.*
+
+
+---
+
+## VI. Complete public repository register
+
+This is the complete first-pass register of the public project repositories visible in the account inventory. It is intentionally blunt: a repository may be an experiment, a product prototype or an unfinished shell. All are not presented as equally mature.
+
+| Repository | Portfolio role | First-pass status |
+|---|---|---|
+| [ai-continuity](https://github.com/DT-09/ai-continuity) | Continuity-oriented AI application | Code exists across application, frontend and tests, but its README is empty. Audit the actual user problem, entry points and test coverage before defining its public thesis. |
+| [ai-assurance-infrastructure](https://github.com/DT-09/ai-assurance-infrastructure) | Vendor-neutral AI assurance protocol and control infrastructure | Substantial documented system. Needs independent protocol conformance, adversarial tests and external interoperability evidence. |
+| [Vesper](https://github.com/DT-09/Vesper) | Question-led adaptive learning environment | Documented static learning product. Needs learning-outcome evaluation, not more feature breadth. |
+| [LedgerTrace](https://github.com/DT-09/LedgerTrace) | Unresolved repository identity | Its README currently describes Caseweft, not LedgerTrace. This identity collision must be resolved before the repository is promoted or modified. |
+| [VentureLabs](https://github.com/DT-09/VentureLabs) | Evidence-led venture validation workspace | Working browser-local workflow documented. Needs usability tests with founders and evidence that its experiment discipline improves decisions. |
+| [IL-ROSSO](https://github.com/DT-09/IL-ROSSO) | Ferrari history and racing-culture atlas | Working editorial React application documented. Needs claim-by-claim source review and a carefully curated historical corpus. |
+| [AurelDesktop](https://github.com/DT-09/AurelDesktop) | Native Windows desktop companion | Standalone desktop widget documented. Needs installation, accessibility, multi-monitor and safe-restore verification. |
+| [DealTie](https://github.com/DT-09/DealTie) | Financial document consistency workbench | Defined analyst workflow and deterministic comparison semantics. Needs a labelled test corpus and measured extraction accuracy. |
+| [Migraven](https://github.com/DT-09/Migraven) | Data migration export verification | C17 engine, CLI and evidence-reporting workflow documented. Needs benchmark corpus and independent comparison against known defects. |
+| [DatasheetDelta](https://github.com/DT-09/DatasheetDelta) | Engineering revision comparison | Structured extraction and unit-aware comparison documented. Needs annotated engineering documents and measured extraction error. |
+| [CommitmentGraph](https://github.com/DT-09/CommitmentGraph) | Evidence-linked commitment investigation | Self-hosted workspace and provenance controls documented. Needs security review and multi-user isolation before handling external business data. |
+| [KERNIQ](https://github.com/DT-09/KERNIQ) | Shopify contribution-aware commerce recommendations | Product analytics and Shopify integration documented. Needs end-to-end development-store verification, reproducible worker deployment and causal measurement of incremental impact. |
+| [Vectrum](https://github.com/DT-09/Vectrum) | Structural API/schema compatibility and dependency impact | Rust CLI/library documented. Needs adversarial compatibility corpus and measured false-safe/false-breaking rates. |
+| [Ortheon](https://github.com/DT-09/Ortheon) | Formal structural computation | Rust models and deterministic analyses documented. Needs formal specification, proof/refinement and comparative benchmarks. |
+| [Strata](https://github.com/DT-09/Strata) | Local-first visual SQL and data engineering | Browser-local DuckDB-Wasm workflow documented. Needs large-file, browser and recovery benchmarks. |
+| [Vantage](https://github.com/DT-09/Vantage) | Deterministic, fault-aware workflow runtime | Go DAG engine and journal documented. Needs crash injection, stress tests and quantified recovery guarantees. |
+| [Phantom](https://github.com/DT-09/Phantom) | Passive PCAP analysis in x86-64 Assembly | Bounded parser and direct-syscall executable documented. Needs fuzzing and differential validation against independent analyzers. |
+| [Aurelis](https://github.com/DT-09/Aurelis) | Agent authority contracts and runtime policy enforcement | FastAPI authority service, default-deny evaluator, single-use permits and runtime receipts documented. Needs independent adversarial evaluation and a clearly separated deployment boundary. |
+| [Aeris](https://github.com/DT-09/Aeris) | Compressed-air utility intelligence | Early software core with synthetic telemetry and transparent calculations. Hardware, field validation and diagnostic accuracy remain unproven. |
+| [CRARD](https://github.com/DT-09/CRARD) | Product-security reporting readiness and casework | Local case-pack and SBOM triage utilities documented. Needs source-current regulatory review and independent test fixtures. |
+| [Shakespeare](https://github.com/DT-09/Shakespeare) | Esoteric-language programming experiment | Small Shakespeare Programming Language Fibonacci program. Keep as a compact experiment; verify execution against a known interpreter. |
+| [Caseweft](https://github.com/DT-09/Caseweft) | Accounts-receivable deduction evidence workbench | README documents a narrow AP exception workbench, creating a product-identity mismatch with the stated AR direction. Reconcile the actual code, README and product scope before further promotion. |
+| [Nodus](https://github.com/DT-09/Nodus) | Business commitment and revenue execution system | Early product. Define one complete user workflow and demonstrate signal-to-evidence-to-action-to-verification before claiming autonomous intelligence. |
+| [AVIA](https://github.com/DT-09/AVIA) | Not yet established | Repository was empty in the account inventory. Do not present it as a project until a real problem and first tested artifact exist. |
+
+The profile repository `DT-09/DT-09` is the portfolio index itself and is not counted as a separate project. Private repositories are intentionally not described here.
+
+## VII. Repository identity problems to resolve
+
+Three problems should be fixed before adding more projects:
+
+1. **LedgerTrace / Caseweft collision:** LedgerTrace's README identifies itself as Caseweft. The Caseweft repository also has its own product definition, and its README describes an AP exception workbench rather than the AR deduction direction previously associated with the name. Inspect code and history before deciding whether to consolidate, rename or separate these repositories.
+2. **Aurelis / AI Assurance Infrastructure overlap:** both concern AI authority and assurance. Define a clear boundary: one should be the concrete authority-enforcement product; the other should be the interoperable protocol, benchmark and infrastructure—or consolidate duplicated code and docs.
+3. **ai-continuity / AVIA:** neither should be promoted by title alone. Inspect the implementation, define one narrow user problem and produce a clean, runnable proof.
+
+## VIII. What makes each repository a real asset
+
+The next pass should not mass-produce README prose. For each repository, complete these deliverables:
+
+- **One-sentence thesis:** a specific problem and the project's distinct answer.
+- **Mechanism diagram:** actual architecture, not decorative clip art.
+- **Runnable proof:** clean-checkout commands and a synthetic example.
+- **Test evidence:** meaningful unit, integration, boundary and failure tests.
+- **Comparative evidence:** baseline, benchmark or competing method where relevant.
+- **Artifact:** a CLI, library, working app, dataset, report, protocol, proof or reproducible experiment.
+- **Honest maturity label:** experiment, prototype, evaluation-stage or production-ready, supported by evidence.
+- **Next research question:** one unresolved technical challenge that would make the work meaningfully better.
+
+Do not add features merely to make repositories look larger. The goal is to make each repository necessary, technically coherent and independently inspectable.
