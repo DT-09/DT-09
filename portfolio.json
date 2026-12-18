@@ -96,5 +96,6 @@
       "field": "Engineering data",
       "stage": "Working comparison tool"
     }
-  ]
+  ],
+  "schema_version": 1
 }
