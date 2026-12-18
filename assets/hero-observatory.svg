@@ -1,44 +1,57 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="500" viewBox="0 0 1440 500" role="img" aria-labelledby="title desc">
-<title id="title">DT—09 — independent research and engineering</title>
-<desc id="desc">A restrained charcoal and antique-gold identity graphic with an animated orbital instrument.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="520" viewBox="0 0 1440 520" role="img" aria-labelledby="t d">
+<title id="t">DT—09 / Dhairya T. — research and engineering</title>
+<desc id="d">An animated scientific instrument showing an evolving path from question to model, test and revision, in charcoal and antique gold.</desc>
 <defs>
- <linearGradient id="background" x2="1" y2="1"><stop stop-color="#090B0E"/><stop offset="1" stop-color="#171B20"/></linearGradient>
- <linearGradient id="gold"><stop stop-color="#8D7045"/><stop offset=".5" stop-color="#D0B27C"/><stop offset="1" stop-color="#8D7045"/></linearGradient>
- <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#E8E5DD" stroke-opacity=".035"/></pattern>
- <radialGradient id="glow"><stop stop-color="#C6A36A" stop-opacity=".15"/><stop offset="1" stop-color="#C6A36A" stop-opacity="0"/></radialGradient>
- <clipPath id="clip"><rect x="18" y="18" width="1404" height="464" rx="20"/></clipPath>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#090B0E"/><stop offset=".58" stop-color="#11161D"/><stop offset="1" stop-color="#1A1B1D"/></linearGradient>
+ <linearGradient id="gold"><stop stop-color="#80633C"/><stop offset=".5" stop-color="#D9BC88"/><stop offset="1" stop-color="#80633C"/></linearGradient>
+ <radialGradient id="aura"><stop stop-color="#C6A36A" stop-opacity=".16"/><stop offset="1" stop-color="#C6A36A" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#E8E5DD" stroke-opacity=".035"/></pattern>
+ <clipPath id="clip"><rect x="18" y="18" width="1404" height="484" rx="20"/></clipPath>
 </defs>
-<rect width="1440" height="500" fill="#090B0E"/>
+<rect width="1440" height="520" fill="#090B0E"/>
 <g clip-path="url(#clip)">
- <rect x="18" y="18" width="1404" height="464" rx="20" fill="url(#background)"/>
- <rect x="18" y="18" width="1404" height="464" fill="url(#grid)"/>
+ <rect x="18" y="18" width="1404" height="484" rx="20" fill="url(#bg)"/>
+ <rect x="18" y="18" width="1404" height="484" fill="url(#grid)"/>
  <rect x="18" y="18" width="1404" height="3" fill="url(#gold)"/>
- <circle cx="1130" cy="230" r="320" fill="url(#glow)"/>
- <path d="M365 68V425M70 425H1370" stroke="#C6A36A" stroke-opacity=".22"/>
- <g transform="translate(190 235)" fill="none">
-  <circle r="130" stroke="#C6A36A" stroke-opacity=".72"/>
-  <circle r="108" stroke="#E8E5DD" stroke-opacity=".16" stroke-dasharray="2 8"/>
-  <ellipse rx="98" ry="39" stroke="#C6A36A" stroke-width="1.5" transform="rotate(-35)"/>
-  <ellipse rx="98" ry="39" stroke="#E8E5DD" stroke-opacity=".55" transform="rotate(55)"/>
-  <ellipse rx="98" ry="39" stroke="#C6A36A" stroke-opacity=".6" transform="rotate(90)"/>
-  <path d="M-145 0H145M0 -145V145" stroke="#E8E5DD" stroke-opacity=".14" stroke-dasharray="3 8"/>
-  <circle r="6" fill="#E8D3AC" stroke="none"><animate attributeName="r" values="5;7;5" dur="4s" repeatCount="indefinite"/></circle>
-  <g><circle cx="88" cy="-48" r="4" fill="#C6A36A" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="24s" repeatCount="indefinite"/></g>
+ <circle cx="1135" cy="250" r="360" fill="url(#aura)"/>
+ <g transform="translate(190 242)" fill="none">
+  <circle r="139" stroke="#C6A36A" stroke-opacity=".62"/>
+  <circle r="117" stroke="#E8E5DD" stroke-opacity=".13" stroke-dasharray="2 9"/>
+  <ellipse rx="105" ry="39" stroke="#C6A36A" stroke-width="1.6" transform="rotate(-32)"/>
+  <ellipse rx="105" ry="39" stroke="#E8E5DD" stroke-opacity=".56" transform="rotate(58)"/>
+  <ellipse rx="105" ry="39" stroke="#C6A36A" stroke-opacity=".65" transform="rotate(90)"/>
+  <path d="M-154 0H154M0 -154V154" stroke="#E8E5DD" stroke-opacity=".14" stroke-dasharray="3 8"/>
+  <circle r="6" fill="#E8D3AC" stroke="none"><animate attributeName="r" values="5;8;5" dur="4.8s" repeatCount="indefinite"/></circle>
+  <g><circle cx="96" cy="-46" r="5" fill="#D9BC88" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="22s" repeatCount="indefinite"/></g>
+  <g><circle cx="-71" cy="82" r="3.5" fill="#E8E5DD" stroke="none"/><animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="31s" repeatCount="indefinite"/></g>
+  <circle r="166" stroke="#C6A36A" stroke-opacity=".12" stroke-dasharray="1 11"><animate attributeName="stroke-opacity" values=".08;.28;.08" dur="7s" repeatCount="indefinite"/></circle>
  </g>
  <g font-family="Arial,sans-serif">
-  <text x="410" y="95" fill="#C6A36A" font-size="11" letter-spacing="4">INDEPENDENT RESEARCH &amp; ENGINEERING</text>
-  <text x="1365" y="95" text-anchor="end" fill="#89919B" font-family="monospace" font-size="11" letter-spacing="3">FIELD RECORD / 009</text>
-  <text x="405" y="205" fill="#E8E5DD" font-family="Georgia,serif" font-size="76" letter-spacing="-2">DT—09</text>
-  <text x="410" y="247" fill="#C6A36A" font-family="monospace" font-size="13" letter-spacing="3">INQUIRY  /  ENGINEERING  /  UNDERSTANDING</text>
-  <path d="M410 278H1335" stroke="#E8E5DD" stroke-opacity=".2"/>
-  <text x="410" y="324" fill="#89919B" font-size="11" letter-spacing="2">PRIMARY INTEREST</text>
-  <text x="410" y="355" fill="#E8E5DD" font-family="Georgia,serif" font-size="25">Physics and the mathematics beneath it.</text>
-  <text x="410" y="399" fill="#89919B" font-size="11" letter-spacing="2">METHOD</text>
-  <text x="520" y="399" fill="#E8E5DD" font-family="monospace" font-size="14" letter-spacing="2">QUESTION → MODEL → TEST → REFINE</text>
+  <text x="410" y="105" fill="#C6A36A" font-size="11" letter-spacing="4">INDEPENDENT RESEARCH / ENGINEERING</text>
+  <text x="1364" y="105" text-anchor="end" fill="#89919B" font-family="monospace" font-size="11" letter-spacing="3">FIELD NOTES · 009</text>
+  <text x="405" y="205" fill="#E8E5DD" font-family="Georgia,serif" font-size="82" letter-spacing="-2">DT—09</text>
+  <text x="410" y="246" fill="#C6A36A" font-family="monospace" font-size="13" letter-spacing="3">DHAIRYA T. / QUESTION → UNDERSTANDING</text>
+  <path d="M410 275H1335" stroke="#E8E5DD" stroke-opacity=".2"/>
+  <text x="410" y="318" fill="#89919B" font-size="10" letter-spacing="2">A PRIMARY LENS</text>
+  <text x="410" y="350" fill="#E8E5DD" font-family="Georgia,serif" font-size="25">Physics — and the structures beneath it.</text>
+  <text x="410" y="390" fill="#89919B" font-size="10" letter-spacing="2">A WORKING METHOD</text>
+  <g fill="#E8E5DD" font-family="monospace" font-size="14" letter-spacing="2">
+   <text x="560" y="390" opacity="1">QUESTION<animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.16;.2;.96;1" dur="12s" repeatCount="indefinite"/></text>
+   <text x="560" y="390" opacity="0">FORMALISE<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.16;.2;1" dur="12s" begin="2.4s" repeatCount="indefinite"/></text>
+   <text x="560" y="390" opacity="0">IMPLEMENT<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.16;.2;1" dur="12s" begin="4.8s" repeatCount="indefinite"/></text>
+   <text x="560" y="390" opacity="0">TEST<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.16;.2;1" dur="12s" begin="7.2s" repeatCount="indefinite"/></text>
+   <text x="560" y="390" opacity="0">REVISE<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.01;.16;.2;1" dur="12s" begin="9.6s" repeatCount="indefinite"/></text>
+  </g>
+  <text x="1335" y="390" text-anchor="end" fill="#89919B" font-family="monospace" font-size="10">NO CLAIM WITHOUT EVIDENCE</text>
  </g>
- <rect x="70" y="442" width="1300" height="1" fill="#C6A36A" fill-opacity=".4"/>
- <text x="70" y="466" fill="#89919B" font-family="monospace" font-size="10" letter-spacing="2">EVIDENCE OVER ASSERTION</text>
- <text x="1370" y="466" text-anchor="end" fill="#89919B" font-family="monospace" font-size="10" letter-spacing="2">ALWAYS IN PROGRESS</text>
+ <g transform="translate(72 440)">
+  <path d="M0 0H1296" stroke="#C6A36A" stroke-opacity=".34"/>
+  <g font-family="monospace" font-size="10" letter-spacing="2">
+   <text x="0" y="28" fill="#C6A36A">01 / PHYSICS</text><text x="325" y="28" fill="#89919B">02 / MATHEMATICS</text><text x="680" y="28" fill="#89919B">03 / COMPUTATION</text><text x="1010" y="28" fill="#89919B">04 / ENGINEERING</text>
+  </g>
+  <path d="M0 42H1296" stroke="#E8E5DD" stroke-opacity=".12"/>
+  <circle cx="0" cy="42" r="3" fill="#D9BC88"><animate attributeName="cx" values="0;1296;0" dur="16s" repeatCount="indefinite"/></circle>
+ </g>
 </g>
-<rect x="18.5" y="18.5" width="1403" height="463" rx="20" fill="none" stroke="#C6A36A" stroke-opacity=".38"/>
+<rect x="18.5" y="18.5" width="1403" height="483" rx="20" fill="none" stroke="#C6A36A" stroke-opacity=".34"/>
 </svg>
