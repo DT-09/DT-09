@@ -47,12 +47,12 @@ The strongest projects are presented as questions with a technical answer—not 
 <tr>
 <td width="50%" valign="top">
 
-### [ZODRECAS](https://github.com/DT-09/ZODRECAS)
-<sub>CONCURRENCY · CAUSAL REPLAY · RESEARCH PROTOTYPE</sub>
+### [Aurelis](https://github.com/DT-09/Aurelis)
+<sub>AI AUTHORITY · POLICY EVALUATION · PYTHON</sub>
 
-**Can concurrent executions be replayed without imposing one artificial global event order?**
+**Can an agent's proposed action be checked against explicit authority before a tool is allowed to run?**
 
-Explores Causal Frontier Replay: record worker-local order and observed cross-worker dependencies as a partial order, then derive replay-ready frontiers. The hard problem is dependency completeness—not merely topologically sorting a graph.
+Authority contracts, default-deny evaluation, evidence-linked assessments, short-lived execution permits and runtime receipts. An ALLOW decision is not itself proof that an action succeeded or was safe.
 
 </td>
 <td width="50%" valign="top">
