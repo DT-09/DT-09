@@ -1,6 +1,11 @@
 name: Refresh portfolio metadata
 
 on:
+  push:
+    paths:
+      - 'portfolio.json'
+      - 'scripts/refresh_portfolio.py'
+      - '.github/workflows/refresh-portfolio.yml'
   workflow_dispatch:
   schedule:
     - cron: "17 4 * * *"
