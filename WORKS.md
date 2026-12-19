@@ -148,6 +148,8 @@ A structured-field comparison tool for supported technical document formats, wit
 
 ## IV. Research discipline
 
+### Research method
+
 Every project should earn its place through evidence. A repository is not considered a substantial portfolio work merely because it has a name, interface or ambitious description.
 
 ### The evidence standard
