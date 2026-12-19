@@ -1,20 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="t d">
-<title id="t">DT—09 portfolio observatory</title>
-<desc id="d">Twenty-four public project repositories are visible. Daily repository metadata refresh is configured through GitHub Actions; the first refresh is pending.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
+<title id="t">DT—09 portfolio pulse</title>
+<desc id="d">Live public repository metadata. 24 public projects; 9 updated in the last 30 days. Last refresh 2026-12-19 09:15 UTC.</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B0E12"/><stop offset="1" stop-color="#171B20"/></linearGradient><linearGradient id="gold"><stop stop-color="#80633C"/><stop offset=".5" stop-color="#D9BC88"/><stop offset="1" stop-color="#80633C"/></linearGradient></defs>
-<rect x="1" y="1" width="898" height="268" rx="18" fill="url(#bg)" stroke="#C6A36A" stroke-opacity=".4"/><rect x="1" y="1" width="898" height="3" rx="2" fill="url(#gold)"/>
+<rect x="1" y="1" width="898" height="298" rx="18" fill="url(#bg)" stroke="#C6A36A" stroke-opacity=".4"/>
+<rect x="1" y="1" width="898" height="3" rx="2" fill="url(#gold)"/>
 <g font-family="Arial,sans-serif">
 <text x="38" y="42" fill="#C6A36A" font-size="11" letter-spacing="3">DT—09 / PORTFOLIO OBSERVATORY</text>
-<text x="862" y="42" text-anchor="end" fill="#89919B" font-family="monospace" font-size="10">DAILY METADATA REFRESH CONFIGURED</text>
+<text x="860" y="42" text-anchor="end" fill="#89919B" font-family="monospace" font-size="10">REFRESHED 2026-12-19 09:15 UTC</text>
 <path d="M38 58H862" stroke="#E8E5DD" stroke-opacity=".15"/>
-<text x="44" y="96" fill="#89919B" font-size="10" letter-spacing="2">PUBLIC PROJECT REPOSITORIES</text>
-<text x="44" y="155" fill="#E8E5DD" font-family="Georgia,serif" font-size="54">24</text>
-<text x="270" y="96" fill="#89919B" font-size="10" letter-spacing="2">LIVE ACTIVITY METRICS</text>
-<text x="270" y="133" fill="#E8E5DD" font-family="Georgia,serif" font-size="23">First refresh pending</text>
-<text x="270" y="159" fill="#89919B" font-size="12">The scheduled workflow will populate recent updates from GitHub.</text>
-<path d="M38 184H862" stroke="#E8E5DD" stroke-opacity=".15"/>
-<circle cx="44" cy="218" r="4" fill="#C6A36A"><animate attributeName="opacity" values=".25;1;.25" dur="2.8s" repeatCount="indefinite"/></circle>
-<text x="60" y="222" fill="#E8E5DD" font-size="13">Repository activity is tracked as metadata—not treated as a measure of quality.</text>
-<path d="M38 242H862" stroke="#C6A36A" stroke-opacity=".28"/>
-<text x="44" y="259" fill="#89919B" font-family="monospace" font-size="9">SOURCE: GITHUB PUBLIC REPOSITORY METADATA</text>
+<text x="44" y="94" fill="#89919B" font-size="10" letter-spacing="2">PUBLIC PROJECTS</text>
+<text x="44" y="143" fill="#E8E5DD" font-family="Georgia,serif" font-size="42">24</text>
+<text x="280" y="94" fill="#89919B" font-size="10" letter-spacing="2">UPDATED · 30 DAYS</text>
+<text x="280" y="143" fill="#E8E5DD" font-family="Georgia,serif" font-size="42">09</text>
+<text x="570" y="94" fill="#89919B" font-size="10" letter-spacing="2">LATEST REPOSITORY UPDATE</text>
+<text x="570" y="143" fill="#E8E5DD" font-family="Georgia,serif" font-size="25">12 DEC 2026</text>
+<path d="M38 158H862" stroke="#E8E5DD" stroke-opacity=".15"/>
+<text x="44" y="185" fill="#C6A36A" font-size="10" letter-spacing="2">RECENTLY TOUCHED REPOSITORIES</text>
+<text x="44" y="175" class="project">Aurelis</text><text x="656" y="175" text-anchor="end" class="tag">RECENT</text><text x="44" y="202" class="project">Caseweft</text><text x="656" y="202" text-anchor="end" class="tag">RECENT</text><text x="44" y="229" class="project">AVIA</text><text x="656" y="229" text-anchor="end" class="tag">RECENT</text><text x="44" y="256" class="project">Nodus</text><text x="656" y="256" text-anchor="end" class="tag">RECENT</text>
+<path d="M38 270H862" stroke="#C6A36A" stroke-opacity=".28"/>
+<text x="44" y="287" fill="#89919B" font-family="monospace" font-size="9">SOURCE: GITHUB PUBLIC REPOSITORY METADATA · ACTIVITY IS NOT QUALITY</text>
 </g></svg>
