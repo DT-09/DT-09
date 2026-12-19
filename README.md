@@ -26,10 +26,6 @@ I follow questions across physics, mathematics and computing. Some become code. 
 Also in progress: [Nodus](https://github.com/DT-09/Nodus) · [Caseweft](https://github.com/DT-09/Caseweft) · [LedgerTrace](https://github.com/DT-09/LedgerTrace) · [CommitmentGraph](https://github.com/DT-09/CommitmentGraph) · [Vesper](https://github.com/DT-09/Vesper)
 
 <p align="center">
-  <img src="assets/contribution-topography.svg" alt="Isometric map of GitHub contributions" width="100%">
-</p>
-
-<p align="center">
   <img src="assets/footer-waves.svg" alt="Animated waves and DT-09 signature" width="100%">
 </p>
 
