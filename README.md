@@ -1,110 +1,35 @@
-![DT—09 · Questions first. Models explicit. Results inspectable.](assets/portfolio-field.svg)
+![Dhairya T. — personal index](assets/identity-card.svg)
 
-<p align="center">
-  <a href="https://github.com/DT-09?tab=repositories">Repositories</a>
-  &nbsp;·&nbsp;
-  <a href="WORKS.md">Work register</a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/DT-09?tab=activity">Activity</a>
-</p>
+> “Somewhere, Something Incredible is waiting to be known.”
 
-# Dhairya T.
+I'm a student. I spend my time between physics, mathematics and software — usually following one question far enough that it turns into a project.
 
-I build software to understand difficult systems — and to find out where an idea stops working.
+**At the moment**
+- Thinking about: physics, computation and how complex systems behave.
+- Building: tools for execution, evidence, finance operations and learning.
+- Learning: by making things, breaking them, and working out why.
 
-My work moves between mathematical structures, reliable execution, AI assurance, finance operations and tools for learning. The projects are independent; the habit behind them is shared: make the model explicit, keep evidence close to the result, and test the awkward cases.
+## A little map of the work
 
-I am still learning. These repositories are a record of that process, not a claim that every experiment is a finished product.
-
-## On the workbench
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-### [Ortheon](https://github.com/DT-09/Ortheon)
-**Mathematical structures · Rust**
-
-Graphs, hypergraphs and binary relations in a typed computational framework. The interesting problem is reuse without losing the properties that make each structure distinct.
-
-</td>
-<td width="50%" valign="top">
-
-### [AI Assurance Infrastructure](https://github.com/DT-09/ai-assurance-infrastructure)
-**AI systems · Protocols · Runtime control**
-
-A vendor-neutral protocol, benchmark and deterministic control-plane foundation for examining authority, evidence and policy decisions. Not a safety certification.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Vantage](https://github.com/DT-09/Vantage)
-**Execution systems · Go**
-
-A workflow engine with stable DAG planning, bounded concurrency and a checksummed execution journal. Recovery under failure is the next hard question.
-
-</td>
-<td width="50%" valign="top">
-
-### [Vectrum](https://github.com/DT-09/Vectrum)
-**Compatibility analysis · Rust**
-
-Compares machine-readable contracts and traces potential impact through declared dependencies. Unknown changes stay visible for review.
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [Strata](https://github.com/DT-09/Strata)
-**Data engineering · DuckDB-Wasm**
-
-A browser-based visual SQL workspace for local data pipelines, transformations and result comparison.
-
-</td>
-<td width="50%" valign="top">
-
-### [Phantom](https://github.com/DT-09/Phantom)
-**Low-level systems · x86-64 Assembly**
-
-A passive classic-PCAP analyzer that extracts protocol and flow summaries without libc or a third-party runtime.
-
-</td>
-</tr>
-</table>
-
-## Applied work
-
-| Project | The problem it explores |
+| | |
 |:--|:--|
-| [Nodus](https://github.com/DT-09/Nodus) | Turning sales signals into evidence-backed priorities, review tasks and approval-gated follow-up drafts. |
-| [Caseweft](https://github.com/DT-09/Caseweft) | Investigating accounts-receivable deductions and reconciling invoice-level evidence. |
-| [LedgerTrace](https://github.com/DT-09/LedgerTrace) | Reconstructing purchase-order-backed accounts-payable exceptions from operational exports. |
-| [CommitmentGraph](https://github.com/DT-09/CommitmentGraph) | Linking obligations, events and source records so a business can inspect what happened. |
-| [Vesper](https://github.com/DT-09/Vesper) | Organising learning around questions, hypotheses, sources and revision. |
-| [AI Continuity](https://github.com/DT-09/ai-continuity) | Mapping AI-provider dependencies and examining whether fallbacks have actually been validated. |
+| **[Ortheon](https://github.com/DT-09/Ortheon)** | Mathematical structures in Rust: graphs, hypergraphs and relations. |
+| **[Vantage](https://github.com/DT-09/Vantage)** | A Go workflow runtime. The hard part is what happens when execution fails. |
+| **[AI Assurance Infrastructure](https://github.com/DT-09/ai-assurance-infrastructure)** | Authority, evidence and policy for AI systems. |
+| **[Vectrum](https://github.com/DT-09/Vectrum)** | Contract changes and their possible impact on dependent systems. |
+| **[Strata](https://github.com/DT-09/Strata)** | A local, browser-based SQL and data workspace. |
+| **[Phantom](https://github.com/DT-09/Phantom)** | Offline packet-capture analysis, written in x86-64 Assembly. |
 
-More experiments, including smaller tools and unfinished ideas, are catalogued in the [work register](WORKS.md). It records boundaries and the next evidence each project needs; it does not present every repository as equally mature.
+**Other things on the desk:** [Nodus](https://github.com/DT-09/Nodus) · [Caseweft](https://github.com/DT-09/Caseweft) · [LedgerTrace](https://github.com/DT-09/LedgerTrace) · [CommitmentGraph](https://github.com/DT-09/CommitmentGraph) · [Vesper](https://github.com/DT-09/Vesper) · [AI Continuity](https://github.com/DT-09/ai-continuity)
 
-## How I approach engineering
+Some are more complete than others. I keep the unfinished parts visible; pretending otherwise would make the work less interesting.
 
-- **Start with the question.** A project needs a problem worth isolating, not just a name.
-- **Prefer inspectable mechanisms.** Make inputs, rules, state and outputs visible.
-- **Treat unknowns honestly.** Unknown is not the same as safe, broken or solved.
-- **Test failure, not just the happy path.** Recovery, malformed inputs and boundary conditions matter.
-- **Separate implementation from evidence.** A passing test is useful; it is not proof of market need or production readiness.
-- **Keep the next experiment clear.** Every serious project should have a question it has not answered yet.
+## The last year, in small increments
 
-## Tools I reach for
+![Isometric contribution topography generated from the public GitHub contribution calendar](assets/contribution-topography.svg)
 
-**Languages:** Rust · Go · Python · C/C++ · JavaScript · TypeScript · SQL
-
-**Systems:** Linux · Git · Cloudflare · PostgreSQL · DuckDB · browser runtimes
-
-The tool is secondary to the problem. I am interested in learning the underlying ideas well enough to choose the right one.
+<sub>Generated from GitHub's public contribution calendar. Refreshed daily by GitHub Actions.</sub>
 
 ---
 
-<sub>DT—09 · Built in public, revised in public. The work should speak louder than the profile.</sub>
+<sub>DT—09 · [All repositories](https://github.com/DT-09?tab=repositories) · [Project notes & boundaries](WORKS.md)</sub>
