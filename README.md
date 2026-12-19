@@ -1,57 +1,110 @@
+![DT—09 · Questions first. Models explicit. Results inspectable.](assets/portfolio-field.svg)
+
+<p align="center">
+  <a href="https://github.com/DT-09?tab=repositories">Repositories</a>
+  &nbsp;·&nbsp;
+  <a href="WORKS.md">Work register</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/DT-09?tab=activity">Activity</a>
+</p>
+
 # Dhairya T.
 
-I'm a student interested in physics, mathematics and the engineering of reliable software.
+I build software to understand difficult systems — and to find out where an idea stops working.
 
-I use this account to build things, test ideas and keep a public record of what works. The projects range from small experiments to larger software systems. They are not all at the same stage, and I try to be clear about that.
+My work moves between mathematical structures, reliable execution, AI assurance, finance operations and tools for learning. The projects are independent; the habit behind them is shared: make the model explicit, keep evidence close to the result, and test the awkward cases.
 
-My main interests are:
+I am still learning. These repositories are a record of that process, not a claim that every experiment is a finished product.
 
-- **Mathematics and computation** — representing structures precisely and studying what can be computed from them.
-- **Reliable software** — compatibility, execution, recovery and evidence.
-- **AI systems** — authority, assurance and bounded tool use.
-- **Applied engineering** — turning messy operational data into something people can inspect and act on.
+## On the workbench
 
-## Projects I spend the most time on
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [Ortheon](https://github.com/DT-09/Ortheon)
-A Rust library for finite graphs, hypergraphs and binary relations. It includes validation, traversal, connectivity, relation operations and a small CLI. The larger research question is how to share computational machinery without flattening the mathematics.
+**Mathematical structures · Rust**
+
+Graphs, hypergraphs and binary relations in a typed computational framework. The interesting problem is reuse without losing the properties that make each structure distinct.
+
+</td>
+<td width="50%" valign="top">
 
 ### [AI Assurance Infrastructure](https://github.com/DT-09/ai-assurance-infrastructure)
-A protocol, benchmark and control-plane foundation for checking AI systems against explicit authority and evidence. The repository includes deterministic policy evaluation and runtime-control interfaces. It is not a safety certification.
+**AI systems · Protocols · Runtime control**
+
+A vendor-neutral protocol, benchmark and deterministic control-plane foundation for examining authority, evidence and policy decisions. Not a safety certification.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [Vantage](https://github.com/DT-09/Vantage)
-A Go workflow engine. It plans task graphs, runs independent tasks with bounded concurrency and records execution events in a checksummed journal. Crash recovery and exactly-once effects remain open problems.
+**Execution systems · Go**
+
+A workflow engine with stable DAG planning, bounded concurrency and a checksummed execution journal. Recovery under failure is the next hard question.
+
+</td>
+<td width="50%" valign="top">
 
 ### [Vectrum](https://github.com/DT-09/Vectrum)
-A Rust CLI for comparing machine-readable contracts and tracing possible impact through a dependency graph. Unknown changes are marked for review rather than assumed safe.
+**Compatibility analysis · Rust**
+
+Compares machine-readable contracts and traces potential impact through declared dependencies. Unknown changes stay visible for review.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### [Strata](https://github.com/DT-09/Strata)
-A browser-based visual SQL workspace built around DuckDB-Wasm. It runs local data pipelines, compares results and saves projects in the browser.
+**Data engineering · DuckDB-Wasm**
 
-### [PHANTOM](https://github.com/DT-09/Phantom)
-A passive classic-PCAP analyzer written in x86-64 Assembly. It reads capture files and emits protocol and flow summaries without libc or a third-party runtime.
+A browser-based visual SQL workspace for local data pipelines, transformations and result comparison.
 
-## Other work
+</td>
+<td width="50%" valign="top">
 
-These projects address narrower problems. Some are usable prototypes; others are still early.
+### [Phantom](https://github.com/DT-09/Phantom)
+**Low-level systems · x86-64 Assembly**
 
-- **Finance and operations:** [LedgerTrace](https://github.com/DT-09/LedgerTrace) investigates AP invoice exceptions; [Caseweft](https://github.com/DT-09/Caseweft) structures AR deduction reviews; [DealTie](https://github.com/DT-09/DealTie) compares selected figures across transaction documents.
-- **Data and engineering:** [Migraven](https://github.com/DT-09/Migraven) compares migration exports; [DatasheetDelta](https://github.com/DT-09/DatasheetDelta) compares structured engineering-document fields; [CommitmentGraph](https://github.com/DT-09/CommitmentGraph) links business obligations, events and evidence.
-- **Learning and research:** [Vesper](https://github.com/DT-09/Vesper) is an inquiry-led learning workspace; [VentureLabs](https://github.com/DT-09/VentureLabs) helps structure venture assumptions and experiments.
-- **Other experiments:** [AERIS](https://github.com/DT-09/Aeris), [Aurelis](https://github.com/DT-09/Aurelis), [AI Continuity](https://github.com/DT-09/ai-continuity), [KERNIQ](https://github.com/DT-09/KERNIQ), [IL ROSSO](https://github.com/DT-09/IL-ROSSO), [AUREL Desktop](https://github.com/DT-09/AurelDesktop), [CRARD](https://github.com/DT-09/CRARD) and [Shakespeare](https://github.com/DT-09/Shakespeare).
+A passive classic-PCAP analyzer that extracts protocol and flow summaries without libc or a third-party runtime.
 
-The full register is in [WORKS.md](WORKS.md). It records each project's current boundary and the next piece of evidence it needs.
+</td>
+</tr>
+</table>
 
-## How I work
+## Applied work
 
-I prefer a small working implementation to a large claim. I try to make assumptions visible, keep outputs connected to their inputs, test failure cases and document what a tool cannot establish. A passing test suite is useful evidence, but it is not proof that a product is finished or that anyone needs it.
+| Project | The problem it explores |
+|:--|:--|
+| [Nodus](https://github.com/DT-09/Nodus) | Turning sales signals into evidence-backed priorities, review tasks and approval-gated follow-up drafts. |
+| [Caseweft](https://github.com/DT-09/Caseweft) | Investigating accounts-receivable deductions and reconciling invoice-level evidence. |
+| [LedgerTrace](https://github.com/DT-09/LedgerTrace) | Reconstructing purchase-order-backed accounts-payable exceptions from operational exports. |
+| [CommitmentGraph](https://github.com/DT-09/CommitmentGraph) | Linking obligations, events and source records so a business can inspect what happened. |
+| [Vesper](https://github.com/DT-09/Vesper) | Organising learning around questions, hypotheses, sources and revision. |
+| [AI Continuity](https://github.com/DT-09/ai-continuity) | Mapping AI-provider dependencies and examining whether fallbacks have actually been validated. |
 
-Most repositories here are independent experiments. Where two projects overlap, I want the boundary and any future integration to be explicit rather than implied.
+More experiments, including smaller tools and unfinished ideas, are catalogued in the [work register](WORKS.md). It records boundaries and the next evidence each project needs; it does not present every repository as equally mature.
 
-## Tools
+## How I approach engineering
 
-Python, Rust, Go, C/C++, JavaScript, TypeScript, SQL, Linux and Git.
+- **Start with the question.** A project needs a problem worth isolating, not just a name.
+- **Prefer inspectable mechanisms.** Make inputs, rules, state and outputs visible.
+- **Treat unknowns honestly.** Unknown is not the same as safe, broken or solved.
+- **Test failure, not just the happy path.** Recovery, malformed inputs and boundary conditions matter.
+- **Separate implementation from evidence.** A passing test is useful; it is not proof of market need or production readiness.
+- **Keep the next experiment clear.** Every serious project should have a question it has not answered yet.
+
+## Tools I reach for
+
+**Languages:** Rust · Go · Python · C/C++ · JavaScript · TypeScript · SQL
+
+**Systems:** Linux · Git · Cloudflare · PostgreSQL · DuckDB · browser runtimes
+
+The tool is secondary to the problem. I am interested in learning the underlying ideas well enough to choose the right one.
 
 ---
 
-*Dhairya T. · DT—09*
+<sub>DT—09 · Built in public, revised in public. The work should speak louder than the profile.</sub>
