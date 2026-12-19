@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="190" viewBox="0 0 1120 190" role="img" aria-labelledby="title desc">
+<title id="title">DT-09 — moving waterline</title>
+<desc id="desc">Layered animated wave lines flow across a dark footer beneath the DT-09 signature.</desc>
+<defs>
+ <linearGradient id="night" x2="0" y2="1"><stop stop-color="#101722"/><stop offset="1" stop-color="#080c12"/></linearGradient>
+ <linearGradient id="wave" x2="1"><stop stop-color="#6e8ca5"/><stop offset=".52" stop-color="#d6b477"/><stop offset="1" stop-color="#6e8ca5"/></linearGradient>
+</defs>
+<rect width="1120" height="190" rx="18" fill="url(#night)" stroke="#303b48"/>
+<g fill="none" stroke="url(#wave)" stroke-width="1.4" opacity=".65">
+ <path d="M-20 92 C110 32 190 150 320 92 S530 32 660 92 870 150 1000 92 1150 32 1180 92">
+  <animate attributeName="d" dur="9s" repeatCount="indefinite" values="M-20 92 C110 32 190 150 320 92 S530 32 660 92 870 150 1000 92 1150 32 1180 92;M-20 92 C110 150 190 32 320 92 S530 150 660 92 870 32 1000 92 1150 150 1180 92;M-20 92 C110 32 190 150 320 92 S530 32 660 92 870 150 1000 92 1150 32 1180 92"/>
+ </path>
+ <path d="M-20 112 C110 52 190 170 320 112 S530 52 660 112 870 170 1000 112 1150 52 1180 112" opacity=".45">
+  <animate attributeName="d" dur="12s" repeatCount="indefinite" values="M-20 112 C110 52 190 170 320 112 S530 52 660 112 870 170 1000 112 1150 52 1180 112;M-20 112 C110 170 190 52 320 112 S530 170 660 112 870 52 1000 112 1150 170 1180 112;M-20 112 C110 52 190 170 320 112 S530 52 660 112 870 170 1000 112 1150 52 1180 112"/>
+ </path>
+</g>
+<text x="54" y="54" fill="#e9e6df" font-family="Georgia,serif" font-size="27" letter-spacing="2">DT—09</text>
+<text x="1065" y="54" text-anchor="end" fill="#a9b6c2" font-family="ui-monospace,monospace" font-size="10" letter-spacing="2">IN MOTION / IN PROGRESS</text>
+<text x="54" y="160" fill="#8494a3" font-family="ui-monospace,monospace" font-size="10" letter-spacing="2">SOMEWHERE, SOMETHING INCREDIBLE IS WAITING TO BE KNOWN.</text>
+</svg>
