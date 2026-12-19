@@ -1,0 +1,38 @@
+name: Refresh contribution topography
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 5 * * *"
+  push:
+    paths:
+      - "scripts/update-contribution-topography.py"
+      - ".github/workflows/profile-topography.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Render public contribution calendar
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USER: DT-09
+        run: python scripts/update-contribution-topography.py
+      - name: Commit updated terrain when changed
+        run: |
+          if git diff --quiet -- assets/contribution-topography.svg; then
+            echo "Contribution terrain is already current."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-topography.svg
+          git commit -m "Refresh contribution topography"
+          git push
