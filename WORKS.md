@@ -239,7 +239,7 @@ Three problems should be fixed before adding more projects:
 
 1. **LedgerTrace / Caseweft differentiation:** this identity collision is now corrected. LedgerTrace is the AP exception evidence workbench; Caseweft is the AR deduction investigation and recovery-preparation workspace. Keep their buyers, data models, workflows and public positioning distinct.
 2. **Aurelis / AI Assurance Infrastructure boundary:** keep Aurelis as the concrete authority-assurance product and AI Assurance Infrastructure as the vendor-neutral protocol, benchmark and control-plane foundation. Treat them as separate codebases until a tested integration contract exists.
-3. **ai-continuity / AVIA:** neither should be promoted by title alone. Inspect the implementation, define one narrow user problem and produce a clean, runnable proof.
+3. **ai-continuity / AVIA:** AI Continuity now has a deterministic fallback-readiness engine with regression coverage; its next proof is calibration against outage exercises. AVIA remains an empty repository, so its purpose must be defined before implementation rather than invented from the name.
 
 ## VIII. What makes each repository a real asset
 
