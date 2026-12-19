@@ -1,32 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="t d">
-<title id="t">Dhairya T. — DT—09 identity card</title><desc id="d">A dark, compact research identity card with a custom orbital drawing and personal fields of interest.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="320" viewBox="0 0 1120 320" role="img" aria-labelledby="title desc">
+<title id="title">Dhairya T. — DT-09 identity</title>
+<desc id="desc">A personal identity card with kinetic typography and a slowly orbiting geometric form.</desc>
 <defs>
- <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#101722"/><stop offset="1" stop-color="#1a202b"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#d7b16f" stop-opacity=".23"/><stop offset="1" stop-color="#d7b16f" stop-opacity="0"/></radialGradient>
- <linearGradient id="gold" x2="1"><stop stop-color="#9d7950"/><stop offset=".5" stop-color="#f0d5a1"/><stop offset="1" stop-color="#9d7950"/></linearGradient>
-</defs>
-<rect width="1120" height="300" rx="18" fill="url(#paper)" stroke="#303a47"/>
-<circle cx="850" cy="150" r="160" fill="url(#halo)"/>
-<g stroke="#d5dce4" stroke-opacity=".11" fill="none">
- <path d="M0 72H1120M0 228H1120M650 0V300"/>
- <path d="M48 0V300M1072 0V300"/>
-</g>
-<g transform="translate(865 150)" fill="none" stroke="url(#gold)">
- <ellipse rx="175" ry="67" transform="rotate(-32)" stroke-width="1.2"/>
- <ellipse rx="175" ry="67" transform="rotate(32)" stroke-width="1.2" opacity=".55"/>
- <ellipse rx="175" ry="67" transform="rotate(90)" stroke-width="1.2" opacity=".3"/>
- <circle r="8" fill="#e9c88f" stroke="none"/>
- <circle cx="140" cy="-49" r="5" fill="#e9c88f" stroke="none"/>
- <circle cx="-125" cy="58" r="4" fill="#91a9bb" stroke="none"/>
- <circle cx="12" cy="173" r="4" fill="#91a9bb" stroke="none"/>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#080c12"/><stop offset="1" stop-color="#17212d"/></linearGradient>
+ <linearGradient id="ink"><stop stop-color="#9a7950"/><stop offset=".48" stop-color="#f1d8a6"/><stop offset="1" stop-color="#8ba6bd"/></linearGradient>
+ <radialGradient id="glow"><stop stop-color="#d8b477" stop-opacity=".24"/><stop offset="1" stop-color="#d8b477" stop-opacity="0"/></radialGradient>
+ </defs>
+<rect width="1120" height="320" rx="20" fill="url(#bg)" stroke="#34404c"/>
+<circle cx="850" cy="155" r="205" fill="url(#glow)"/>
+<g fill="none" stroke="#b9c6d2" stroke-opacity=".1"><path d="M0 64H1120M0 255H1120M48 0V320M1072 0V320"/></g>
+<g transform="translate(865 157)" fill="none" stroke="url(#ink)">
+ <g>
+  <ellipse rx="172" ry="64" transform="rotate(-34)" stroke-width="1.2"/>
+  <ellipse rx="172" ry="64" transform="rotate(34)" stroke-width="1.2" opacity=".55"/>
+  <ellipse rx="172" ry="64" transform="rotate(90)" stroke-width="1.2" opacity=".3"/>
+  <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="48s" repeatCount="indefinite"/>
+ </g>
+ <circle r="7" fill="#efd29a" stroke="none"/>
+ <circle cx="138" cy="-49" r="5" fill="#efd29a" stroke="none"/>
+ <circle cx="-126" cy="57" r="4" fill="#91aabd" stroke="none"/>
 </g>
 <g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
- <text x="54" y="48" font-size="11" letter-spacing="3" fill="#c5a879">PERSONAL INDEX  /  09</text>
- <text x="50" y="126" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#edf0f2" letter-spacing="-2">Dhairya T.</text>
- <text x="55" y="157" font-size="12" letter-spacing="2" fill="#a9b5c1">STUDENT · INDEPENDENT BUILDER · CURIOUS BY DEFAULT</text>
- <path d="M55 181H590" stroke="#d7b16f" stroke-opacity=".55"/>
- <text x="55" y="211" font-size="11" letter-spacing="1.5" fill="#d7b16f">I KEEP RETURNING TO</text>
- <text x="55" y="239" font-size="14" fill="#d9e0e7">PHYSICS   /   MATHEMATICS   /   COMPUTING   /   SYSTEMS</text>
- <text x="55" y="275" font-size="10" letter-spacing="1.6" fill="#8392a1">DT—09     ·     NOTES, CODE &amp; QUESTIONS IN PROGRESS</text>
+ <text x="54" y="48" font-size="11" letter-spacing="3" fill="#d2b47e">IDENTITY / FIELD NOTES / 009</text>
+ <text x="50" y="137" font-family="Georgia, 'Times New Roman', serif" font-size="68" letter-spacing="-3" fill="#f0f1ef">Dhairya T.</text>
+ <text x="55" y="170" font-size="12" letter-spacing="2.4" fill="#aab8c5">PHYSICS · MATHEMATICS · COMPUTING</text>
+ <path d="M55 194H600" stroke="#c5a16a" stroke-opacity=".55"/>
+ <text x="55" y="226" font-size="11" letter-spacing="2" fill="#d2b47e">IDENTIFIER</text>
+ <text x="55" y="276" font-family="Georgia,serif" font-size="34" letter-spacing="5" fill="url(#ink)">DT—09</text>
+ <text x="270" y="272" font-size="10" letter-spacing="1.8" fill="#8494a3">STUDENT / BUILDER / QUESTION-KEEPER</text>
+ <text x="55" y="305" font-size="9" letter-spacing="2" fill="#657687">A PERSONAL INDEX — NOT A FINISHED THING</text>
 </g>
 </svg>
