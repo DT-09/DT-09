@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="300" viewBox="0 0 1120 300" role="img" aria-labelledby="t d">
+<title id="t">Dhairya T. — DT—09 identity card</title><desc id="d">A dark, compact research identity card with a custom orbital drawing and personal fields of interest.</desc>
+<defs>
+ <linearGradient id="paper" x2="1" y2="1"><stop stop-color="#101722"/><stop offset="1" stop-color="#1a202b"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#d7b16f" stop-opacity=".23"/><stop offset="1" stop-color="#d7b16f" stop-opacity="0"/></radialGradient>
+ <linearGradient id="gold" x2="1"><stop stop-color="#9d7950"/><stop offset=".5" stop-color="#f0d5a1"/><stop offset="1" stop-color="#9d7950"/></linearGradient>
+</defs>
+<rect width="1120" height="300" rx="18" fill="url(#paper)" stroke="#303a47"/>
+<circle cx="850" cy="150" r="160" fill="url(#halo)"/>
+<g stroke="#d5dce4" stroke-opacity=".11" fill="none">
+ <path d="M0 72H1120M0 228H1120M650 0V300"/>
+ <path d="M48 0V300M1072 0V300"/>
+</g>
+<g transform="translate(865 150)" fill="none" stroke="url(#gold)">
+ <ellipse rx="175" ry="67" transform="rotate(-32)" stroke-width="1.2"/>
+ <ellipse rx="175" ry="67" transform="rotate(32)" stroke-width="1.2" opacity=".55"/>
+ <ellipse rx="175" ry="67" transform="rotate(90)" stroke-width="1.2" opacity=".3"/>
+ <circle r="8" fill="#e9c88f" stroke="none"/>
+ <circle cx="140" cy="-49" r="5" fill="#e9c88f" stroke="none"/>
+ <circle cx="-125" cy="58" r="4" fill="#91a9bb" stroke="none"/>
+ <circle cx="12" cy="173" r="4" fill="#91a9bb" stroke="none"/>
+</g>
+<g font-family="ui-monospace, SFMono-Regular, Menlo, monospace">
+ <text x="54" y="48" font-size="11" letter-spacing="3" fill="#c5a879">PERSONAL INDEX  /  09</text>
+ <text x="50" y="126" font-family="Georgia, 'Times New Roman', serif" font-size="58" fill="#edf0f2" letter-spacing="-2">Dhairya T.</text>
+ <text x="55" y="157" font-size="12" letter-spacing="2" fill="#a9b5c1">STUDENT · INDEPENDENT BUILDER · CURIOUS BY DEFAULT</text>
+ <path d="M55 181H590" stroke="#d7b16f" stroke-opacity=".55"/>
+ <text x="55" y="211" font-size="11" letter-spacing="1.5" fill="#d7b16f">I KEEP RETURNING TO</text>
+ <text x="55" y="239" font-size="14" fill="#d9e0e7">PHYSICS   /   MATHEMATICS   /   COMPUTING   /   SYSTEMS</text>
+ <text x="55" y="275" font-size="10" letter-spacing="1.6" fill="#8392a1">DT—09     ·     NOTES, CODE &amp; QUESTIONS IN PROGRESS</text>
+</g>
+</svg>
