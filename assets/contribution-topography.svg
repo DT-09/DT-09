@@ -3,7 +3,7 @@
 <desc id="desc">An isometric terrain map generated from the public contribution calendar for DT-09.</desc>
 <rect width="1120" height="250" rx="16" fill="#101722" stroke="#303a47"/>
 <text x="40" y="40" fill="#e8edf2" font-family="Georgia,serif" font-size="23">A year, in small increments.</text>
-<text x="40" y="65" fill="#91a0ae" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5">4001 CONTRIBUTIONS · PUBLIC GITHUB ACTIVITY · 2026</text>
+<text x="40" y="65" fill="#91a0ae" font-family="ui-monospace,monospace" font-size="10" letter-spacing="1.5">4344 CONTRIBUTIONS · PUBLIC GITHUB ACTIVITY · 2026</text>
 <polygon points="78,92 84.5,96 84.5,99 78,95" fill="#202b37" opacity=".68"/>
 <polygon points="84.5,96 91,92 91,95 84.5,99" fill="#202b37" opacity=".9"/>
 <polygon points="78,92 84.5,88 91,92 84.5,96" fill="#202b37" stroke="#101722" stroke-width=".6"/>
@@ -1096,9 +1096,12 @@
 <polygon points="945,158 951.5,162 951.5,177 945,173" fill="#e5c58e" opacity=".68"/>
 <polygon points="951.5,162 958,158 958,173 951.5,177" fill="#e5c58e" opacity=".9"/>
 <polygon points="945,158 951.5,154 958,158 951.5,162" fill="#e5c58e" stroke="#101722" stroke-width=".6"/>
-<polygon points="962,92 968.5,96 968.5,99 962,95" fill="#202b37" opacity=".68"/>
-<polygon points="968.5,96 975,92 975,95 968.5,99" fill="#202b37" opacity=".9"/>
-<polygon points="962,92 968.5,88 975,92 968.5,96" fill="#202b37" stroke="#101722" stroke-width=".6"/>
+<polygon points="962,80 968.5,84 968.5,99 962,95" fill="#e5c58e" opacity=".68"/>
+<polygon points="968.5,84 975,80 975,95 968.5,99" fill="#e5c58e" opacity=".9"/>
+<polygon points="962,80 968.5,76 975,80 968.5,84" fill="#e5c58e" stroke="#101722" stroke-width=".6"/>
+<polygon points="962,93 968.5,97 968.5,112 962,108" fill="#e5c58e" opacity=".68"/>
+<polygon points="968.5,97 975,93 975,108 968.5,112" fill="#e5c58e" opacity=".9"/>
+<polygon points="962,93 968.5,89 975,93 968.5,97" fill="#e5c58e" stroke="#101722" stroke-width=".6"/>
 <text x="40" y="222" fill="#91a0ae" font-family="ui-monospace,monospace" font-size="10">QUIET DAYS ARE PART OF THE RECORD.</text>
 <g font-family="ui-monospace,monospace" font-size="9" fill="#91a0ae"><text x="910" y="220">LESS</text><text x="1060" y="220">MORE</text></g>
 <rect x="955" y="211" width="13" height="8" rx="1" fill="#202b37"/>
