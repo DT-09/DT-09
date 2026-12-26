@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-labelledby="t d">
 <title id="t">DT—09 portfolio pulse</title>
-<desc id="d">Live public repository metadata. 23 public projects; 8 updated in the last 30 days. Last refresh 2026-12-25 10:36 UTC.</desc>
+<desc id="d">Live public repository metadata. 23 public projects; 8 updated in the last 30 days. Last refresh 2026-12-26 10:01 UTC.</desc>
 <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#0B0E12"/><stop offset="1" stop-color="#171B20"/></linearGradient><linearGradient id="gold"><stop stop-color="#80633C"/><stop offset=".5" stop-color="#D9BC88"/><stop offset="1" stop-color="#80633C"/></linearGradient></defs>
 <rect x="1" y="1" width="898" height="298" rx="18" fill="url(#bg)" stroke="#C6A36A" stroke-opacity=".4"/>
 <rect x="1" y="1" width="898" height="3" rx="2" fill="url(#gold)"/>
 <g font-family="Arial,sans-serif">
 <text x="38" y="42" fill="#C6A36A" font-size="11" letter-spacing="3">DT—09 / PORTFOLIO OBSERVATORY</text>
-<text x="860" y="42" text-anchor="end" fill="#89919B" font-family="monospace" font-size="10">REFRESHED 2026-12-25 10:36 UTC</text>
+<text x="860" y="42" text-anchor="end" fill="#89919B" font-family="monospace" font-size="10">REFRESHED 2026-12-26 10:01 UTC</text>
 <path d="M38 58H862" stroke="#E8E5DD" stroke-opacity=".15"/>
 <text x="44" y="94" fill="#89919B" font-size="10" letter-spacing="2">PUBLIC PROJECTS</text>
 <text x="44" y="143" fill="#E8E5DD" font-family="Georgia,serif" font-size="42">23</text>
